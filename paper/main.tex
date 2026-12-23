@@ -1,17 +1,23 @@
-% ADA 2026 semester project. Compiles with the SIAM class (Overleaf template
-% "Template for SIAM journals"); falls back to article for a local preview.
-\IfFileExists{siamart220329.cls}{%
-  \documentclass[onefignum,onetabnum]{siamart220329}%
-}{%
+% ADA 2026 semester project. Compiles with the SIAM class of the Overleaf
+% template "Template for SIAM journals" (siamart171218 or later); falls back
+% to article for a local preview.
+\IfFileExists{siamart220329.cls}{\documentclass[onefignum,onetabnum]{siamart220329}}{%
+\IfFileExists{siamart190516.cls}{\documentclass[onefignum,onetabnum]{siamart190516}}{%
+\IfFileExists{siamart171218.cls}{\documentclass[onefignum,onetabnum]{siamart171218}}{%
   \documentclass[11pt]{article}
   \usepackage[margin=1.15in]{geometry}
   \usepackage{amsthm}
   \newcommand{\headers}[2]{}
   \newenvironment{keywords}{\par\smallskip\noindent\textbf{Key words.}\ }{\par}
   \newenvironment{MSCcodes}{\par\noindent\textbf{MSC codes.}\ }{\par}
-}
+}}}
 \usepackage{graphicx,booktabs,amsmath,amssymb,url}
-\usepackage[hidelinks]{hyperref}
+\usepackage{hyperref}
+\hypersetup{hidelinks}
+\emergencystretch=2em
+\makeatletter
+\@ifundefined{MSCcodes}{\@ifundefined{AMS}{}{\newenvironment{MSCcodes}{\begin{AMS}}{\end{AMS}}}}{}
+\makeatother
 \graphicspath{{../figures/}}
 \newcommand{\tabdir}{../tables}
 
@@ -276,7 +282,7 @@ Claude (Anthropic), an AI assistant, was used throughout this project to compare
 \begin{table}[h]
   \caption{Classification on the test runs (opening 2010--2019). The base rate is the share of runs that close. Rows 3 to 5 are robustness checks with the logistic regression.}\label{tab:clf}
   \centering\small
-  \input{\tabdir/tab2_classification.tex}
+  \resizebox{\textwidth}{!}{\input{\tabdir/tab2_classification.tex}}
 \end{table}
 \begin{table}[h]
   \caption{LSTM against the logistic regression on the same runs; bootstrap interval of the difference in AUC (LSTM minus logit).}\label{tab:lstm}
@@ -304,7 +310,7 @@ Claude (Anthropic), an AI assistant, was used throughout this project to compare
 \begin{table}[h]
   \caption{Cox proportional hazards model (777 training runs). Hazard ratios for a one-standard-deviation increase in each feature; below 1 means a lower risk of closing in any given week.}\label{tab:cox}
   \centering\small
-  \input{\tabdir/tab5_cox.tex}
+  \resizebox{\textwidth}{!}{\input{\tabdir/tab5_cox.tex}}
 \end{table}
 \begin{table}[h]
   \caption{Stylised value of closing runs after week 4 when the calibrated probability of closing exceeds $t$, 370 test runs, assuming a weekly margin of $\pm$15\% of gross (an assumption, not data). Value against keeping every run open, in millions of 2020 dollars.}\label{tab:dollars}

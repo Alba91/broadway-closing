@@ -1,0 +1,4 @@
+model,n_test,base_rate,auc,balanced_accuracy,brier,chosen
+Neural network (MLP),370,0.732,0.808,0.532,0.168,"{'mlpclassifier__alpha': 100, 'mlpclassifier__hidden_layer_sizes': (16,)}"
+k-nearest neighbours,370,0.732,0.8,0.577,0.167,{'kneighborsclassifier__n_neighbors': 100}
+Decision tree,370,0.732,0.706,0.603,0.249,"{'max_depth': 3, 'min_samples_leaf': 30}"

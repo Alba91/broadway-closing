@@ -1,0 +1,709 @@
+run_id,window,closes_26w,p_lstm,p_logit
+A View from the Bridge #2,4 weeks (classification sample),1,0.63210464,0.4629734282474041
+Present Laughter #2,4 weeks (classification sample),1,0.8757086,0.5306189863832594
+Time Stands Still #1,4 weeks (classification sample),1,0.8772284,0.5097907299317332
+The Miracle Worker #1,4 weeks (classification sample),1,0.9457394,0.5432991613379488
+A Behanding in Spokane #1,4 weeks (classification sample),1,0.670685,0.47360884620063226
+Next Fall #1,4 weeks (classification sample),1,0.9740006,0.6001621221848552
+Looped #1,4 weeks (classification sample),1,0.96857375,0.564066499693206
+All About Me #1,4 weeks (classification sample),1,0.9487422,0.5333002471629527
+Come Fly Away #1,4 weeks (classification sample),0,0.47990113,0.4462578632217668
+Red #1,4 weeks (classification sample),1,0.7512152,0.5065398858454999
+Million Dollar Quartet #1,4 weeks (classification sample),0,0.84606504,0.504478394730654
+The Addams Family #1,4 weeks (classification sample),0,0.19732867,0.3708879615353907
+Lend Me a Tenor #2,4 weeks (classification sample),1,0.8178196,0.49756823473825895
+Sondheim on Sondheim #1,4 weeks (classification sample),1,0.75370157,0.4872758000549529
+"Promises, Promises #1",4 weeks (classification sample),0,0.2625623,0.40117954411553314
+American Idiot #1,4 weeks (classification sample),0,0.66259974,0.43754073577912106
+La Cage aux Folles #3,4 weeks (classification sample),0,0.86437,0.4890474157660193
+Enron #1,4 weeks (classification sample),1,0.92670393,0.5052504090184734
+Collected Stories #1,4 weeks (classification sample),1,0.9518145,0.565014656550972
+Fences #2,4 weeks (classification sample),1,0.53607166,0.42439306071292043
+Everyday Rapture #1,4 weeks (classification sample),1,0.9373652,0.5842763229497366
+Mrs. Warren's Profession #1,4 weeks (classification sample),1,0.9104888,0.5474646771202341
+Brief Encounter #1,4 weeks (classification sample),1,0.8806594,0.5206855953445577
+The Pitmen Painters #1,4 weeks (classification sample),1,0.88299245,0.5441853142768103
+La Bete #2,4 weeks (classification sample),1,0.9102354,0.5273764817948371
+Lombardi #1,4 weeks (classification sample),0,0.9476725,0.5377406842212265
+Bloody Bloody Andrew Jackson #1,4 weeks (classification sample),1,0.85935515,0.5020840591180472
+Time Stands Still #2,4 weeks (classification sample),1,0.9121512,0.5094806462225422
+A Life in the Theatre #1,4 weeks (classification sample),1,0.9055831,0.5125103466534068
+Women on the Verge of a Nervous Breakdown #1,4 weeks (classification sample),1,0.7507057,0.47005487920326094
+Driving Miss Daisy #1,4 weeks (classification sample),0,0.54079086,0.434382292354924
+The Scottsboro Boys #1,4 weeks (classification sample),1,0.9031137,0.5167355013939772
+Colin Quinn: Long Story Short #1,4 weeks (classification sample),1,0.9111354,0.6116772198145208
+Rain: A Tribute to the Beatles #1,4 weeks (classification sample),0,0.8904813,0.48563954687102284
+The Merchant of Venice #2,4 weeks (classification sample),1,0.61433315,0.41276131026527646
+A Free Man of Color #1,4 weeks (classification sample),1,0.857135,0.49867473751767444
+The Pee-wee Herman Show #1,4 weeks (classification sample),1,0.78682834,0.45956927225973415
+Elf #1,4 weeks (classification sample),1,0.5563201,0.4083538903822956
+Spider-Man Turn Off the Dark #1,4 weeks (classification sample),0,0.37042943,0.3732024193942355
+The Importance of Being Earnest #1,4 weeks (classification sample),0,0.80806893,0.5111511602738508
+That Championship Season #1,4 weeks (classification sample),1,0.59820956,0.4514657580823486
+Good People #1,4 weeks (classification sample),1,0.85854656,0.5081742834639119
+The Book of Mormon #1,4 weeks (classification sample),0,0.48852968,0.4231063347905446
+How to Succeed in Business Without Really Trying #2,4 weeks (classification sample),0,0.40859818,0.41492283645949657
+Arcadia #2,4 weeks (classification sample),1,0.75862443,0.49148824843500744
+Ghetto Klown #1,4 weeks (classification sample),1,0.8467531,0.4905734220171271
+Priscilla Queen of the Desert #1,4 weeks (classification sample),0,0.36769983,0.4222675116960705
+Anything Goes #2,4 weeks (classification sample),0,0.71037114,0.4581966053845525
+Catch Me If You Can #1,4 weeks (classification sample),1,0.48405963,0.43131536715552515
+Bengal Tiger at the Baghdad Zoo #1,4 weeks (classification sample),1,0.7668843,0.465528463984853
+The Motherf**ker With the Hat #1,4 weeks (classification sample),1,0.9119232,0.5015601063940216
+War Horse #1,4 weeks (classification sample),0,0.4733027,0.427407150291426
+Wonderland #1,4 weeks (classification sample),1,0.70392555,0.4653911086588846
+Rock of Ages #2,4 weeks (classification sample),0,0.90934306,0.5432344324345669
+Baby It's You! #1,4 weeks (classification sample),1,0.81159115,0.4950495178000813
+Sister Act #1,4 weeks (classification sample),0,0.55419517,0.44398529647836354
+High #1,4 weeks (classification sample),1,0.99150884,0.5857675593697598
+The People in the Picture #1,4 weeks (classification sample),1,0.9427446,0.5357993865458992
+Born Yesterday #2,4 weeks (classification sample),1,0.96859294,0.5553577955693181
+Jerusalem #1,4 weeks (classification sample),1,0.7749653,0.5027177302275823
+The House of Blue Leaves #2,4 weeks (classification sample),1,0.70778936,0.4706869431634333
+The Normal Heart #1,4 weeks (classification sample),1,0.8995236,0.5567237303741575
+Master Class #2,4 weeks (classification sample),1,0.8953508,0.5211521877180844
+Hair #2,4 weeks (classification sample),1,0.9747388,0.5257242227929573
+Follies #2,4 weeks (classification sample),1,0.6728194,0.45381297572089435
+Man and Boy #1,4 weeks (classification sample),1,0.90943545,0.5318978011170472
+The Mountaintop #1,4 weeks (classification sample),1,0.5103835,0.4398208635463246
+Relatively Speaking #1,4 weeks (classification sample),1,0.4757975,0.433552901758143
+Other Desert Cities #1,4 weeks (classification sample),0,0.7147546,0.4716632512068693
+Chinglish #1,4 weeks (classification sample),1,0.9499725,0.5373508985230179
+Venus in Fur #1,4 weeks (classification sample),0,0.8692673,0.5154982639245728
+Godspell #1,4 weeks (classification sample),0,0.8558918,0.48507538746244827
+"Hugh Jackman, Back on Broadway #1",4 weeks (classification sample),1,0.3155703,0.3807173080956214
+Seminar #1,4 weeks (classification sample),0,0.87541294,0.5046028729233909
+Bonnie & Clyde #1,4 weeks (classification sample),1,0.8117107,0.48606928623879514
+Private Lives #3,4 weeks (classification sample),1,0.9217594,0.5258632166727499
+On a Clear Day You Can See Forever #1,4 weeks (classification sample),1,0.51541334,0.4239422178603802
+Lysistrata Jones #1,4 weeks (classification sample),1,0.9846927,0.5934071865922237
+An Evening with Patti LuPone and Mandy Patinkin #1,4 weeks (classification sample),1,0.91108096,0.5070067029385315
+Stick Fly #1,4 weeks (classification sample),1,0.89601916,0.5182741664268945
+Porgy and Bess #1,4 weeks (classification sample),0,0.4754103,0.42711345258664357
+The Road to Mecca #1,4 weeks (classification sample),1,0.93254983,0.5840354199239796
+Wit #1,4 weeks (classification sample),1,0.9136942,0.5317197454097432
+Death of a Salesman #2,4 weeks (classification sample),1,0.575808,0.4312958590923495
+Once #1,4 weeks (classification sample),0,0.6449701,0.4575199280017476
+Jesus Christ Superstar #2,4 weeks (classification sample),1,0.6238833,0.4503522510462148
+The Best Man #2,4 weeks (classification sample),0,0.58792245,0.446530175742758
+Ghost The Musical #1,4 weeks (classification sample),1,0.5766604,0.44136335066754573
+Evita #1,4 weeks (classification sample),0,0.22317831,0.3800468236930864
+Newsies #1,4 weeks (classification sample),0,0.48929557,0.4190630417248654
+End of the Rainbow #1,4 weeks (classification sample),1,0.896471,0.5274055837706277
+Magic/Bird #1,4 weeks (classification sample),1,0.976857,0.5664314320033751
+Peter and the Starcatcher #1,4 weeks (classification sample),0,0.92986315,0.5344216900343661
+Clybourne Park #1,4 weeks (classification sample),1,0.8824297,0.5239938668889748
+Don't Dress For Dinner #1,4 weeks (classification sample),1,0.95125693,0.5446924455764928
+Nice Work If You Can Get It #1,4 weeks (classification sample),0,0.33884323,0.41109319075712353
+A Streetcar Named Desire #4,4 weeks (classification sample),1,0.9365233,0.5331400193261971
+The Columnist #1,4 weeks (classification sample),1,0.86434287,0.5115309731663672
+Leap of Faith #1,4 weeks (classification sample),1,0.9482625,0.5246083606324669
+"One Man, Two Guvnors #1",4 weeks (classification sample),1,0.85014474,0.4847979590082022
+The Lyons #1,4 weeks (classification sample),1,0.97573775,0.5711939497537712
+Harvey #1,4 weeks (classification sample),1,0.70612395,0.459412535340218
+Bring It On: The Musical #1,4 weeks (classification sample),1,0.78364944,0.4874873377143813
+Chaplin #1,4 weeks (classification sample),1,0.676235,0.46838754184332226
+An Enemy of the People #1,4 weeks (classification sample),1,0.94775933,0.5438867895494404
+Grace #1,4 weeks (classification sample),1,0.7254837,0.4732875624687768
+Cyrano de Bergerac #2,4 weeks (classification sample),1,0.95903283,0.5569330371476006
+Who's Afraid of Virginia Woolf? #2,4 weeks (classification sample),1,0.92935467,0.5424564175128049
+The Heiress #2,4 weeks (classification sample),1,0.69262123,0.4702362339473986
+Annie #2,4 weeks (classification sample),0,0.6121536,0.4569087163418336
+Scandalous: The Life and Trials of Aimee Semple McPherson #1,4 weeks (classification sample),1,0.987456,0.5738332994042784
+The Mystery of Edwin Drood #2,4 weeks (classification sample),1,0.97328794,0.5520284394023303
+Glengarry Glen Ross #2,4 weeks (classification sample),1,0.47668314,0.4047544089428272
+Elf #2,4 weeks (classification sample),1,0.88956946,0.4835991172881859
+Dead Accounts #1,4 weeks (classification sample),1,0.6948098,0.4703987745146466
+"A Christmas Story, The Musical #1",4 weeks (classification sample),1,0.45498222,0.41887273408028947
+Golden Boy #1,4 weeks (classification sample),1,0.94872344,0.5416130752445653
+The Anarchist #1,4 weeks (classification sample),1,0.8631798,0.5150138342647678
+Picnic #2,4 weeks (classification sample),1,0.95524865,0.5780642336134473
+The Other Place #1,4 weeks (classification sample),1,0.93416756,0.5437458878731914
+Cat on a Hot Tin Roof #4,4 weeks (classification sample),1,0.4697036,0.427468495560796
+Manilow on Broadway #1,4 weeks (classification sample),1,0.908615,0.43992913706171766
+Cinderella #1,4 weeks (classification sample),0,0.3467658,0.4042058921953774
+Hands on a Hardbody #1,4 weeks (classification sample),1,0.97692937,0.5550085404220203
+Ann #1,4 weeks (classification sample),1,0.8966279,0.5135923858203643
+Kinky Boots #1,4 weeks (classification sample),0,0.4279539,0.4221344615575031
+Lucky Guy #1,4 weeks (classification sample),1,0.3268974,0.3822178023439685
+Breakfast at Tiffany's #1,4 weeks (classification sample),1,0.91790736,0.515887394042149
+Matilda The Musical #1,4 weeks (classification sample),0,0.35168034,0.4046518806188995
+Vanya and Sonia and Masha and Spike #1,4 weeks (classification sample),1,0.8729388,0.5052168007292909
+Motown The Musical #1,4 weeks (classification sample),0,0.28563783,0.38918744587500154
+The Big Knife #1,4 weeks (classification sample),1,0.93511933,0.5322105132236231
+Pippin #1,4 weeks (classification sample),0,0.5559639,0.43957726981968137
+The Assembled Parties #1,4 weeks (classification sample),1,0.9537779,0.5474046097438009
+The Nance #1,4 weeks (classification sample),1,0.86964357,0.48353099986051046
+The Trip to Bountiful #1,4 weeks (classification sample),0,0.7924541,0.4896119326845449
+The Testament of Mary #1,4 weeks (classification sample),1,0.9586806,0.5147517798425707
+Orphans #1,4 weeks (classification sample),1,0.67264766,0.4665700175043856
+Jekyll & Hyde #2,4 weeks (classification sample),1,0.9681711,0.5141517361209839
+Macbeth #4,4 weeks (classification sample),1,0.92168903,0.48519564815156935
+I'll Eat You Last: A Chat With Sue Mengers #1,4 weeks (classification sample),1,0.69373786,0.43392916286173117
+First Date #1,4 weeks (classification sample),1,0.802162,0.4813122853877253
+Forever Tango #3,4 weeks (classification sample),1,0.9612503,0.5402384506352383
+Soul Doctor #1,4 weeks (classification sample),1,0.9562454,0.54947012387724
+Let It Be #1,4 weeks (classification sample),1,0.9771922,0.5403201729864618
+Romeo and Juliet #1,4 weeks (classification sample),1,0.7994935,0.47849824040492867
+The Glass Menagerie #3,4 weeks (classification sample),1,0.7576362,0.47615263591753526
+Big Fish #1,4 weeks (classification sample),1,0.51533175,0.4431747879926947
+A Night With Janis Joplin #1,4 weeks (classification sample),1,0.79595834,0.5083969863861316
+The Winslow Boy #1,4 weeks (classification sample),1,0.9447695,0.5548128569865428
+A Time to Kill #1,4 weeks (classification sample),1,0.89497393,0.5280079037364125
+The Snow Geese #1,4 weeks (classification sample),1,0.8883568,0.5156845200018293
+Betrayal #2,4 weeks (classification sample),1,0.41850463,0.4060238200181372
+Twelfth Night / Richard III #1,4 weeks (classification sample),1,0.68554956,0.453887113234126
+After Midnight #1,4 weeks (classification sample),0,0.8168392,0.4872340878395265
+A Gentleman's Guide to Love and Murder #1,4 weeks (classification sample),0,0.9015568,0.5114793637270165
+No Man's Land / Waiting for Godot #1,4 weeks (classification sample),1,0.5898294,0.43913849924431014
+Macbeth #5,4 weeks (classification sample),1,0.87815535,0.5059866160663246
+700 Sundays #2,4 weeks (classification sample),1,0.83693016,0.4171421711325099
+Beautiful: The Carole King Musical #1,4 weeks (classification sample),0,0.5114729,0.42905609623701774
+Machinal #1,4 weeks (classification sample),1,0.93046075,0.5597219896726219
+Outside Mullingar #1,4 weeks (classification sample),1,0.90677375,0.5219683436497295
+Bronx Bombers #1,4 weeks (classification sample),1,0.9787439,0.5490944156153322
+The Bridges of Madison County #1,4 weeks (classification sample),1,0.88810664,0.5091316887050729
+All The Way #1,4 weeks (classification sample),1,0.5212614,0.4385654809988843
+Rocky #1,4 weeks (classification sample),0,0.6826094,0.4476784151088883
+Mothers and Sons #1,4 weeks (classification sample),1,0.9310072,0.5302416139919284
+Aladdin #1,4 weeks (classification sample),0,0.385694,0.41127847011673546
+Les Miserables #3,4 weeks (classification sample),0,0.49832076,0.41313252442758785
+If/Then #1,4 weeks (classification sample),0,0.37506363,0.4091284553082027
+A Raisin in the Sun #2,4 weeks (classification sample),1,0.47160405,0.4047849236859433
+Bullets Over Broadway #1,4 weeks (classification sample),1,0.4753632,0.42955092566667463
+The Realistic Joneses #1,4 weeks (classification sample),1,0.8194126,0.4810266730654513
+Act One #1,4 weeks (classification sample),1,0.89775723,0.5028350813540307
+Cabaret #3,4 weeks (classification sample),0,0.6545005,0.45818510447779753
+Of Mice and Men #1,4 weeks (classification sample),1,0.4612437,0.41928255311362783
+Hedwig and the Angry Inch #1,4 weeks (classification sample),0,0.5129467,0.40705114018419386
+Violet #1,4 weeks (classification sample),1,0.88677186,0.516059999964887
+Lady Day at Emerson's Bar and Grill #1,4 weeks (classification sample),0,0.84022176,0.480389502821821
+The Velocity of Autumn #1,4 weeks (classification sample),1,0.9942018,0.6061457915001386
+Casa Valentina #1,4 weeks (classification sample),1,0.9265486,0.5369086378403544
+The Cripple of Inishmaan #1,4 weeks (classification sample),1,0.9315363,0.5106371628847631
+Holler If Ya Hear Me #1,4 weeks (classification sample),1,0.99221957,0.6139019576479513
+This Is Our Youth #1,4 weeks (classification sample),1,0.8488574,0.4923806024290563
+It's Only a Play #1,4 weeks (classification sample),0,0.34926558,0.3889187454556895
+You Can't Take It With You #1,4 weeks (classification sample),1,0.70280033,0.47743883408885573
+The Country House #1,4 weeks (classification sample),1,0.94061345,0.5343985831846739
+The Curious Incident of the Dog in the Night-Time #1,4 weeks (classification sample),0,0.76236904,0.45351967621680345
+Love Letters #2,4 weeks (classification sample),1,0.9859375,0.5993895426068474
+On the Town #2,4 weeks (classification sample),0,0.7272431,0.4680133762133201
+Disgraced #1,4 weeks (classification sample),1,0.85904866,0.5050170658363234
+The Last Ship #1,4 weeks (classification sample),1,0.68410397,0.4505794152375404
+The Real Thing #2,4 weeks (classification sample),1,0.7906585,0.47913449203671926
+A Delicate Balance #2,4 weeks (classification sample),1,0.5226305,0.42971955803272305
+Side Show #2,4 weeks (classification sample),1,0.8871519,0.4986627224408974
+The River #1,4 weeks (classification sample),1,0.62051,0.42848633149473375
+The Elephant Man #2,4 weeks (classification sample),1,0.48847398,0.4189407908317561
+Honeymoon in Vegas #1,4 weeks (classification sample),1,0.8310213,0.4850405840723128
+The Illusionists - Witness the Impossible #1,4 weeks (classification sample),1,0.6497206,0.42585672068538355
+Constellations #1,4 weeks (classification sample),1,0.75418043,0.470743779580804
+Fish in the Dark #1,4 weeks (classification sample),1,0.3756502,0.3950497385207991
+On the Twentieth Century #1,4 weeks (classification sample),1,0.8585496,0.5009502817100734
+The Audience #1,4 weeks (classification sample),1,0.55330384,0.40503753242135954
+The Heidi Chronicles #1,4 weeks (classification sample),1,0.89667046,0.5197365946370361
+Skylight #2,4 weeks (classification sample),1,0.7408481,0.4668928013308982
+An American in Paris #1,4 weeks (classification sample),0,0.4221901,0.4165434884152351
+Hand to God #1,4 weeks (classification sample),0,0.95979434,0.551550200979594
+The King and I #3,4 weeks (classification sample),0,0.56670713,0.43543386062635414
+Finding Neverland #1,4 weeks (classification sample),0,0.3608287,0.39531509353497846
+Wolf Hall: Parts 1 & 2 #1,4 weeks (classification sample),1,0.7335705,0.44769229597423055
+It Shoulda Been You #1,4 weeks (classification sample),1,0.8677839,0.4917601096545216
+Gigi #1,4 weeks (classification sample),1,0.7388175,0.463375596461985
+Something Rotten! #1,4 weeks (classification sample),0,0.6104063,0.45791002808160647
+Doctor Zhivago #1,4 weeks (classification sample),1,0.7937864,0.48083443619772187
+The Visit #2,4 weeks (classification sample),1,0.9780297,0.5627039457830234
+Fun Home #1,4 weeks (classification sample),0,0.86217946,0.5015058968560687
+Airline Highway #1,4 weeks (classification sample),1,0.9789134,0.5724903106679401
+Living on Love #1,4 weeks (classification sample),1,0.98834914,0.572096801176942
+An Act of God #1,4 weeks (classification sample),1,0.6201811,0.4432593835275975
+Amazing Grace #1,4 weeks (classification sample),1,0.88063973,0.5165058236108597
+Penn & Teller On Broadway #1,4 weeks (classification sample),1,0.75796187,0.41245877463124836
+Hamilton #1,4 weeks (classification sample),0,0.31394362,0.38625830038411246
+Spring Awakening #2,4 weeks (classification sample),1,0.9463728,0.5270121232423198
+Old Times #1,4 weeks (classification sample),1,0.8641775,0.5065794966462106
+Fool For Love #1,4 weeks (classification sample),1,0.89473027,0.5241737983473365
+The Gin Game #2,4 weeks (classification sample),1,0.8825482,0.5097986254345132
+Dames at Sea #1,4 weeks (classification sample),1,0.9476284,0.5450871983990204
+Therese Raquin #1,4 weeks (classification sample),1,0.8186693,0.4839231137533754
+Sylvia #1,4 weeks (classification sample),1,0.8369157,0.4840565287406853
+King Charles III #1,4 weeks (classification sample),1,0.843338,0.4772813342859481
+Allegiance #1,4 weeks (classification sample),1,0.827248,0.48723246809380266
+On Your Feet! #1,4 weeks (classification sample),0,0.3799004,0.4146744453849097
+A View from the Bridge #3,4 weeks (classification sample),1,0.85184354,0.4985738461417787
+China Doll #1,4 weeks (classification sample),1,0.39831036,0.3903189978554297
+Misery #1,4 weeks (classification sample),1,0.5159397,0.4312772958667327
+Lord of the Dance: Dangerous Games #1,4 weeks (classification sample),1,0.98194516,0.5530155044035802
+The Color Purple #2,4 weeks (classification sample),0,0.5904952,0.4532849249204725
+School of Rock - The Musical #1,4 weeks (classification sample),0,0.55056435,0.426582870040152
+Fiddler on the Roof #3,4 weeks (classification sample),0,0.45455652,0.4218674502609992
+The Illusionists - Live On Broadway #1,4 weeks (classification sample),1,0.9108413,0.47048038879156856
+Noises Off #2,4 weeks (classification sample),1,0.8007633,0.4955390772867322
+Our Mother's Brief Affair #1,4 weeks (classification sample),1,0.9693548,0.5660283063688303
+The Humans #1,4 weeks (classification sample),0,0.9206592,0.5282348009933666
+Blackbird #1,4 weeks (classification sample),1,0.89327586,0.5061120988750494
+Disaster! #1,4 weeks (classification sample),1,0.95205384,0.5188605329750865
+Hughie #2,4 weeks (classification sample),1,0.97281504,0.5752074436610789
+She Loves Me #3,4 weeks (classification sample),1,0.88306856,0.49752720587633337
+Eclipsed #1,4 weeks (classification sample),1,0.91769254,0.5209473264144173
+Bright Star #1,4 weeks (classification sample),1,0.92942226,0.5067513877155397
+The Crucible #3,4 weeks (classification sample),1,0.69133157,0.44965397529247575
+"Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed #1",4 weeks (classification sample),1,0.73740447,0.4363301882811388
+Waitress #1,4 weeks (classification sample),0,0.4882733,0.4153453709330241
+American Psycho #1,4 weeks (classification sample),1,0.7698927,0.4689748625730906
+The Father #2,4 weeks (classification sample),1,0.9358463,0.5440145345304699
+Tuck Everlasting #1,4 weeks (classification sample),1,0.9323241,0.5098444280534404
+Long Day's Journey Into Night #4,4 weeks (classification sample),1,0.82777387,0.4936217020588559
+Fully Committed #1,4 weeks (classification sample),1,0.8787743,0.4958198318583964
+Cirque du Soleil Paramour #1,4 weeks (classification sample),0,0.3982455,0.4042636855924367
+An Act of God #2,4 weeks (classification sample),1,0.95738506,0.5650553767091558
+Cats #2,4 weeks (classification sample),0,0.7371307,0.4340913700850035
+"Holiday Inn, The New Irving Berlin Musical #1",4 weeks (classification sample),1,0.8792428,0.5169557115060014
+The Cherry Orchard #2,4 weeks (classification sample),1,0.8903478,0.5219730120079561
+Lewis Black: Black to the Future #1,4 weeks (classification sample),1,0.92802536,0.48760948223426365
+The Encounter #1,4 weeks (classification sample),1,0.94870824,0.5531216573565306
+"Oh, Hello on Broadway #1",4 weeks (classification sample),1,0.843912,0.4901010676365204
+The Front Page #2,4 weeks (classification sample),1,0.43521363,0.4055450768006051
+Heisenberg #1,4 weeks (classification sample),1,0.8917306,0.5121672796071639
+Falsettos #2,4 weeks (classification sample),1,0.8584679,0.4817364576222929
+Les Liaisons Dangereuses #3,4 weeks (classification sample),1,0.7737243,0.47113921137961245
+"Natasha, Pierre & The Great Comet of 1812 #1",4 weeks (classification sample),0,0.4135763,0.4069272010779081
+A Bronx Tale The Musical #1,4 weeks (classification sample),0,0.63753283,0.439064940534366
+In Transit #1,4 weeks (classification sample),1,0.9013044,0.5392352379267483
+Dear Evan Hansen #1,4 weeks (classification sample),0,0.6223211,0.42490030414596197
+The Illusionists - Turn of the Century #1,4 weeks (classification sample),1,0.93444955,0.4727292936477608
+The Present #1,4 weeks (classification sample),1,0.5760763,0.40996444985153174
+Jitney #1,4 weeks (classification sample),1,0.9109557,0.527427848169325
+Sunset Boulevard #2,4 weeks (classification sample),1,0.8335897,0.41811281664467803
+The Glass Menagerie #4,4 weeks (classification sample),1,0.90126956,0.4987205792677044
+Sunday in the Park with George #3,4 weeks (classification sample),1,0.76754,0.4347957472771965
+Significant Other #1,4 weeks (classification sample),1,0.98663044,0.5977788010595474
+The Price #3,4 weeks (classification sample),1,0.7769845,0.4724842514562692
+Come From Away #1,4 weeks (classification sample),0,0.7173534,0.4506451002191345
+Miss Saigon #2,4 weeks (classification sample),0,0.56875336,0.4373484947411086
+Sweat #1,4 weeks (classification sample),1,0.92800295,0.5305804290436633
+"Amelie, A New Musical #1",4 weeks (classification sample),1,0.75080585,0.4623364149145146
+Present Laughter #3,4 weeks (classification sample),1,0.79644555,0.4734645444628711
+The Play That Goes Wrong #1,4 weeks (classification sample),0,0.9300991,0.5161645916292441
+War Paint #1,4 weeks (classification sample),0,0.49576634,0.4228483041730667
+Groundhog Day #1,4 weeks (classification sample),0,0.732208,0.45786654707799346
+"Hello, Dolly! #2",4 weeks (classification sample),0,0.37886125,0.3650714093010119
+Oslo #1,4 weeks (classification sample),1,0.81648004,0.47227396194795584
+Anastasia #1,4 weeks (classification sample),0,0.43678266,0.40340334987897614
+The Little Foxes #2,4 weeks (classification sample),1,0.89564675,0.5214230192433952
+"A Doll's House, Part 2 #1",4 weeks (classification sample),1,0.99229985,0.5964743816558666
+Charlie and the Chocolate Factory #1,4 weeks (classification sample),0,0.41049892,0.404979375040181
+Bandstand #1,4 weeks (classification sample),1,0.8066471,0.477198983494594
+Indecent #1,4 weeks (classification sample),1,0.9785126,0.5705164892445103
+Six Degrees of Separation #2,4 weeks (classification sample),1,0.9345258,0.5354929801568131
+1984 #1,4 weeks (classification sample),1,0.95294726,0.5347656497725151
+Marvin's Room #1,4 weeks (classification sample),1,0.95769995,0.5505030660981163
+Michael Moore: The Terms of My Surrender #1,4 weeks (classification sample),1,0.93486917,0.5088864938307524
+Prince of Broadway #1,4 weeks (classification sample),1,0.88215274,0.5183385760395803
+Time and the Conways #1,4 weeks (classification sample),1,0.9064069,0.5136128891433464
+The Band's Visit #1,4 weeks (classification sample),0,0.55124,0.41897434401975525
+Junk #1,4 weeks (classification sample),1,0.75031817,0.45179888634491644
+Springsteen On Broadway #1,4 weeks (classification sample),0,0.7975396,0.34535283023855323
+M. Butterfly #2,4 weeks (classification sample),1,0.854869,0.4818594888361472
+Latin History for Morons #1,4 weeks (classification sample),1,0.8712419,0.4786541554851992
+Meteor Shower #1,4 weeks (classification sample),1,0.5277136,0.41322351895883835
+The Parisian Woman #1,4 weeks (classification sample),1,0.6649615,0.4432389004794994
+"SpongeBob SquarePants, The Broadway Musical #1",4 weeks (classification sample),0,0.7214944,0.4510766271795628
+Once On This Island #2,4 weeks (classification sample),0,0.79308844,0.49712410231011994
+Home for the Holidays #1,4 weeks (classification sample),1,0.9973793,0.6758911143265697
+The Children #1,4 weeks (classification sample),1,0.94892424,0.5630067335139358
+Farinelli and the King #1,4 weeks (classification sample),1,0.7844832,0.4380860738831852
+John Lithgow: Stories By Heart #1,4 weeks (classification sample),1,0.8736208,0.516355233588394
+Escape to Margaritaville #1,4 weeks (classification sample),1,0.7855331,0.45861941947966467
+Frozen #2,4 weeks (classification sample),0,0.44457635,0.39425427063649154
+Angels in America: A Gay Fantasia on National Themes #1,4 weeks (classification sample),1,0.60765374,0.4246923607676288
+Lobby Hero #1,4 weeks (classification sample),1,0.8771513,0.5080193149254238
+Three Tall Women #1,4 weeks (classification sample),1,0.7376302,0.4585119015880666
+Carousel #2,4 weeks (classification sample),0,0.5204371,0.4243770700359071
+Mean Girls #1,4 weeks (classification sample),0,0.4078884,0.3961003042855769
+My Fair Lady #2,4 weeks (classification sample),0,0.55649585,0.4276328260952733
+"Harry Potter and the Cursed Child, Parts One and Two #1",4 weeks (classification sample),0,0.28773874,0.3632794357985915
+Rocktopia #1,4 weeks (classification sample),1,0.90649927,0.4783685224369508
+The Iceman Cometh #3,4 weeks (classification sample),1,0.68148774,0.420008774180638
+Children of a Lesser God #1,4 weeks (classification sample),1,0.9669126,0.5268275876464485
+Travesties #1,4 weeks (classification sample),1,0.91421556,0.5163482486885369
+Summer: The Donna Summer Musical #1,4 weeks (classification sample),0,0.5139456,0.4211861607338132
+Saint Joan #2,4 weeks (classification sample),1,0.971715,0.5595386855857087
+The Boys in the Band #1,4 weeks (classification sample),1,0.53037804,0.4130502436218065
+Head Over Heels #1,4 weeks (classification sample),0,0.9468894,0.5208878903028554
+Straight White Men #1,4 weeks (classification sample),1,0.87712336,0.5046423434798634
+Gettin' the Band Back Together #1,4 weeks (classification sample),1,0.95764923,0.5205371629526908
+Pretty Woman: The Musical #1,4 weeks (classification sample),0,0.47900763,0.4037304201661312
+Bernhardt/Hamlet #1,4 weeks (classification sample),1,0.9278711,0.5248831567537152
+The Nap #1,4 weeks (classification sample),1,0.970127,0.56636041477577
+The Lifespan of a Fact #1,4 weeks (classification sample),1,0.6278909,0.4529502049754536
+The Waverly Gallery #1,4 weeks (classification sample),1,0.88960665,0.492398670367997
+American Son #1,4 weeks (classification sample),1,0.82755435,0.49426654445627627
+King Kong #1,4 weeks (classification sample),0,0.6474381,0.4248722915348464
+The Ferryman #1,4 weeks (classification sample),0,0.76219594,0.4481005835852402
+Torch Song #1,4 weeks (classification sample),1,0.9444687,0.5419140394223533
+Mike Birbiglia's The New One #1,4 weeks (classification sample),1,0.9662989,0.5559845163698428
+The Prom #1,4 weeks (classification sample),0,0.89797676,0.5091252430023707
+To Kill A Mockingbird #1,4 weeks (classification sample),0,0.4449703,0.3906228970267424
+The Cher Show #1,4 weeks (classification sample),0,0.50776803,0.4276121442431053
+Network #1,4 weeks (classification sample),0,0.5117776,0.4008373707267161
+The Illusionists - Magic Of The Holidays #1,4 weeks (classification sample),1,0.8686001,0.4252230131601967
+Choir Boy #1,4 weeks (classification sample),1,0.933263,0.5302684418814593
+True West #2,4 weeks (classification sample),1,0.8230888,0.49997604831452075
+Be More Chill #1,4 weeks (classification sample),1,0.82849807,0.47117313198423644
+"Kiss Me, Kate #2",4 weeks (classification sample),1,0.8012742,0.46526445936733424
+King Lear #2,4 weeks (classification sample),1,0.849244,0.4836840526033399
+Ain't Too Proud-The Life and Times of the Temptations #1,4 weeks (classification sample),0,0.53482586,0.41727863157380013
+Hillary and Clinton #1,4 weeks (classification sample),1,0.89301777,0.4934623948192919
+What the Constitution Means to Me #1,4 weeks (classification sample),1,0.888879,0.5173919905412925
+Gary: A Sequel to Titus Andronicus #1,4 weeks (classification sample),1,0.89803255,0.4944395787508464
+Burn This #2,4 weeks (classification sample),1,0.6592711,0.443754566407243
+Oklahoma! #1,4 weeks (classification sample),0,0.83459103,0.4793473939151956
+Hadestown #1,4 weeks (classification sample),0,0.71705306,0.4435959833032646
+Beetlejuice #1,4 weeks (classification sample),0,0.6437882,0.42879400630417425
+Tootsie #1,4 weeks (classification sample),0,0.59262264,0.42721242998110587
+All My Sons #3,4 weeks (classification sample),1,0.8545888,0.4931389316785193
+Ink #1,4 weeks (classification sample),1,0.8980756,0.5182963830446408
+Frankie and Johnny in the Clair de Lune #2,4 weeks (classification sample),1,0.97347146,0.540068557986799
+Moulin Rouge! The Musical! #1,4 weeks (classification sample),0,0.4674626,0.36807198673806163
+Sea Wall/A Life #1,4 weeks (classification sample),1,0.8598846,0.46536955633247573
+Betrayal #3,4 weeks (classification sample),1,0.8243917,0.47317507745213366
+A View from the Bridge #2,8 weeks (runs of 9+ weeks),1,0.28775984,0.4829105334343035
+Present Laughter #2,8 weeks (runs of 9+ weeks),1,0.8489836,0.5112121413245094
+Time Stands Still #1,8 weeks (runs of 9+ weeks),1,0.7985804,0.505380465338733
+A Behanding in Spokane #1,8 weeks (runs of 9+ weeks),1,0.8922065,0.5005764500546358
+Next Fall #1,8 weeks (runs of 9+ weeks),1,0.8061263,0.5418354854642721
+Come Fly Away #1,8 weeks (runs of 9+ weeks),0,0.3446238,0.48410287887053544
+Million Dollar Quartet #1,8 weeks (runs of 9+ weeks),0,0.62454623,0.5024517977079243
+Red #1,8 weeks (runs of 9+ weeks),1,0.70925313,0.5057959324341865
+Lend Me a Tenor #2,8 weeks (runs of 9+ weeks),1,0.8595133,0.5128859303384021
+The Addams Family #1,8 weeks (runs of 9+ weeks),0,0.11952461,0.46432049448459434
+Sondheim on Sondheim #1,8 weeks (runs of 9+ weeks),1,0.8513449,0.5006478727878078
+"Promises, Promises #1",8 weeks (runs of 9+ weeks),0,0.114432395,0.4605677156477655
+American Idiot #1,8 weeks (runs of 9+ weeks),0,0.38684976,0.4830804810314808
+Collected Stories #1,8 weeks (runs of 9+ weeks),1,0.93684924,0.5325285990853112
+La Cage aux Folles #3,8 weeks (runs of 9+ weeks),0,0.7516416,0.49476767385854425
+Fences #2,8 weeks (runs of 9+ weeks),1,0.23164721,0.4740499254152331
+Everyday Rapture #1,8 weeks (runs of 9+ weeks),1,0.812784,0.5302252461276329
+Mrs. Warren's Profession #1,8 weeks (runs of 9+ weeks),1,0.88285035,0.5225952318123861
+Brief Encounter #1,8 weeks (runs of 9+ weeks),1,0.7841792,0.5064942703664048
+The Pitmen Painters #1,8 weeks (runs of 9+ weeks),1,0.8636228,0.5281452545093283
+A Life in the Theatre #1,8 weeks (runs of 9+ weeks),1,0.98590565,0.5327608234155461
+La Bete #2,8 weeks (runs of 9+ weeks),1,0.9703795,0.5259169562458222
+Lombardi #1,8 weeks (runs of 9+ weeks),0,0.60836875,0.5079387404120386
+Time Stands Still #2,8 weeks (runs of 9+ weeks),1,0.9481293,0.5118468489327702
+Bloody Bloody Andrew Jackson #1,8 weeks (runs of 9+ weeks),1,0.89459956,0.5090386849013167
+Driving Miss Daisy #1,8 weeks (runs of 9+ weeks),0,0.5435925,0.48314285266058593
+The Scottsboro Boys #1,8 weeks (runs of 9+ weeks),1,0.86890805,0.5184719151682484
+Women on the Verge of a Nervous Breakdown #1,8 weeks (runs of 9+ weeks),1,0.8451644,0.5073161019863414
+The Merchant of Venice #2,8 weeks (runs of 9+ weeks),1,0.5919081,0.4711898689789381
+Rain: A Tribute to the Beatles #1,8 weeks (runs of 9+ weeks),0,0.91637146,0.5005499075172338
+Colin Quinn: Long Story Short #1,8 weeks (runs of 9+ weeks),1,0.8913808,0.5445451528687734
+A Free Man of Color #1,8 weeks (runs of 9+ weeks),1,0.95207626,0.5186316895763199
+The Pee-wee Herman Show #1,8 weeks (runs of 9+ weeks),1,0.822322,0.4891311282855769
+Elf #1,8 weeks (runs of 9+ weeks),1,0.05795022,0.45942132902302546
+Spider-Man Turn Off the Dark #1,8 weeks (runs of 9+ weeks),0,0.49788117,0.44728103099966243
+The Importance of Being Earnest #1,8 weeks (runs of 9+ weeks),0,0.5666215,0.4974285545519344
+That Championship Season #1,8 weeks (runs of 9+ weeks),1,0.834602,0.4984289516414669
+Good People #1,8 weeks (runs of 9+ weeks),1,0.81731683,0.5020612594743976
+How to Succeed in Business Without Really Trying #2,8 weeks (runs of 9+ weeks),0,0.236584,0.47132794892570823
+Arcadia #2,8 weeks (runs of 9+ weeks),1,0.9576103,0.5169362123607151
+The Book of Mormon #1,8 weeks (runs of 9+ weeks),0,0.30572808,0.4737095871011326
+Ghetto Klown #1,8 weeks (runs of 9+ weeks),1,0.932885,0.5116876061293684
+Priscilla Queen of the Desert #1,8 weeks (runs of 9+ weeks),0,0.36114427,0.4759985519844176
+Anything Goes #2,8 weeks (runs of 9+ weeks),0,0.50886285,0.48765725288711903
+Bengal Tiger at the Baghdad Zoo #1,8 weeks (runs of 9+ weeks),1,0.9465538,0.5087870466866667
+Catch Me If You Can #1,8 weeks (runs of 9+ weeks),1,0.32180846,0.48112831054793237
+War Horse #1,8 weeks (runs of 9+ weeks),0,0.3695623,0.47895555933229583
+The Motherf**ker With the Hat #1,8 weeks (runs of 9+ weeks),1,0.20778055,0.4933902766277718
+Baby It's You! #1,8 weeks (runs of 9+ weeks),1,0.7028904,0.49583942841876805
+Rock of Ages #2,8 weeks (runs of 9+ weeks),0,0.8280672,0.5130066696864031
+Sister Act #1,8 weeks (runs of 9+ weeks),0,0.32995534,0.4786580598040115
+The People in the Picture #1,8 weeks (runs of 9+ weeks),1,0.9467608,0.5276525147191885
+Born Yesterday #2,8 weeks (runs of 9+ weeks),1,0.93226177,0.5290827678523421
+Jerusalem #1,8 weeks (runs of 9+ weeks),1,0.49745855,0.49502504441810435
+The House of Blue Leaves #2,8 weeks (runs of 9+ weeks),1,0.8922059,0.5028113436743523
+The Normal Heart #1,8 weeks (runs of 9+ weeks),1,0.60476756,0.5105796577509387
+Master Class #2,8 weeks (runs of 9+ weeks),1,0.7967845,0.5085677790054742
+Hair #2,8 weeks (runs of 9+ weeks),1,0.9871994,0.5195137666558483
+Follies #2,8 weeks (runs of 9+ weeks),1,0.21586359,0.4738415181287157
+Man and Boy #1,8 weeks (runs of 9+ weeks),1,0.7955666,0.5103869091574043
+Relatively Speaking #1,8 weeks (runs of 9+ weeks),1,0.62721145,0.4906545743507565
+The Mountaintop #1,8 weeks (runs of 9+ weeks),1,0.5046631,0.48416084324417963
+Other Desert Cities #1,8 weeks (runs of 9+ weeks),0,0.75244033,0.495788730444193
+Godspell #1,8 weeks (runs of 9+ weeks),0,0.8515484,0.5152631095687634
+Venus in Fur #1,8 weeks (runs of 9+ weeks),0,0.6683992,0.5010669698523486
+Chinglish #1,8 weeks (runs of 9+ weeks),1,0.98395145,0.5306563478543636
+"Hugh Jackman, Back on Broadway #1",8 weeks (runs of 9+ weeks),1,0.09275302,0.45828900671623524
+Seminar #1,8 weeks (runs of 9+ weeks),0,0.7617903,0.5005073164501296
+Private Lives #3,8 weeks (runs of 9+ weeks),1,0.9747713,0.5139133948354268
+Bonnie & Clyde #1,8 weeks (runs of 9+ weeks),1,0.9558201,0.5174281095560843
+On a Clear Day You Can See Forever #1,8 weeks (runs of 9+ weeks),1,0.87464887,0.4868192280525638
+Lysistrata Jones #1,8 weeks (runs of 9+ weeks),1,0.8892218,0.5309423381854079
+An Evening with Patti LuPone and Mandy Patinkin #1,8 weeks (runs of 9+ weeks),1,0.9155954,0.5011471898552075
+Stick Fly #1,8 weeks (runs of 9+ weeks),1,0.9258126,0.518968092166121
+Porgy and Bess #1,8 weeks (runs of 9+ weeks),0,0.22381437,0.4715109309577524
+The Road to Mecca #1,8 weeks (runs of 9+ weeks),1,0.8582201,0.5265460932044447
+Wit #1,8 weeks (runs of 9+ weeks),1,0.85732347,0.5204792612092517
+Death of a Salesman #2,8 weeks (runs of 9+ weeks),1,0.880974,0.48125364209089827
+Once #1,8 weeks (runs of 9+ weeks),0,0.73236907,0.49176692236852865
+Jesus Christ Superstar #2,8 weeks (runs of 9+ weeks),1,0.7256116,0.49652618318308006
+The Best Man #2,8 weeks (runs of 9+ weeks),0,0.42080307,0.4803001119379768
+Ghost The Musical #1,8 weeks (runs of 9+ weeks),1,0.7673036,0.4914988368050684
+Evita #1,8 weeks (runs of 9+ weeks),0,0.116634905,0.46258348866595844
+Newsies #1,8 weeks (runs of 9+ weeks),0,0.44857034,0.4759279101690078
+End of the Rainbow #1,8 weeks (runs of 9+ weeks),1,0.9218218,0.5160250474251229
+Peter and the Starcatcher #1,8 weeks (runs of 9+ weeks),0,0.83120966,0.5116147086338976
+Don't Dress For Dinner #1,8 weeks (runs of 9+ weeks),1,0.9405385,0.532608857683462
+Clybourne Park #1,8 weeks (runs of 9+ weeks),1,0.6699146,0.5095183631053732
+Nice Work If You Can Get It #1,8 weeks (runs of 9+ weeks),0,0.26857528,0.47268808402748863
+"One Man, Two Guvnors #1",8 weeks (runs of 9+ weeks),1,0.8099106,0.4972640504879124
+The Columnist #1,8 weeks (runs of 9+ weeks),1,0.90753096,0.5107114094359217
+The Lyons #1,8 weeks (runs of 9+ weeks),1,0.95697844,0.528187699783055
+A Streetcar Named Desire #4,8 weeks (runs of 9+ weeks),1,0.8738369,0.5133625218184303
+Harvey #1,8 weeks (runs of 9+ weeks),1,0.49174985,0.48688338071729975
+Bring It On: The Musical #1,8 weeks (runs of 9+ weeks),1,0.86538315,0.5029252912790955
+Chaplin #1,8 weeks (runs of 9+ weeks),1,0.7814374,0.49649761686224114
+An Enemy of the People #1,8 weeks (runs of 9+ weeks),1,0.87461644,0.5274705508168809
+Cyrano de Bergerac #2,8 weeks (runs of 9+ weeks),1,0.9620296,0.5436235442938642
+Grace #1,8 weeks (runs of 9+ weeks),1,0.96973,0.5200155774569903
+Who's Afraid of Virginia Woolf? #2,8 weeks (runs of 9+ weeks),1,0.92045605,0.5228370325790109
+Annie #2,8 weeks (runs of 9+ weeks),0,0.1270915,0.47712212849221125
+The Heiress #2,8 weeks (runs of 9+ weeks),1,0.79375345,0.5030380179348449
+Scandalous: The Life and Trials of Aimee Semple McPherson #1,8 weeks (runs of 9+ weeks),1,0.92231286,0.5317641176742214
+Glengarry Glen Ross #2,8 weeks (runs of 9+ weeks),1,0.4522225,0.47045422116438457
+The Mystery of Edwin Drood #2,8 weeks (runs of 9+ weeks),1,0.75268453,0.5179434720746802
+Elf #2,8 weeks (runs of 9+ weeks),1,0.11090223,0.4785491299323218
+Dead Accounts #1,8 weeks (runs of 9+ weeks),1,0.9586588,0.5133254658724171
+Golden Boy #1,8 weeks (runs of 9+ weeks),1,0.6427023,0.5103828608987291
+Picnic #2,8 weeks (runs of 9+ weeks),1,0.7951127,0.5245679608453552
+The Other Place #1,8 weeks (runs of 9+ weeks),1,0.6319392,0.5135662547866362
+Cat on a Hot Tin Roof #4,8 weeks (runs of 9+ weeks),1,0.75218236,0.4952507748072565
+Cinderella #1,8 weeks (runs of 9+ weeks),0,0.3049476,0.47489343836216813
+Ann #1,8 weeks (runs of 9+ weeks),1,0.9733715,0.5199743993009507
+Kinky Boots #1,8 weeks (runs of 9+ weeks),0,0.22676471,0.4677920197289199
+Lucky Guy #1,8 weeks (runs of 9+ weeks),1,0.16505238,0.4586613096686556
+Vanya and Sonia and Masha and Spike #1,8 weeks (runs of 9+ weeks),1,0.9187729,0.5118444770533613
+Matilda The Musical #1,8 weeks (runs of 9+ weeks),0,0.5101111,0.47083934565907254
+Motown The Musical #1,8 weeks (runs of 9+ weeks),0,0.29307637,0.469485605170115
+The Assembled Parties #1,8 weeks (runs of 9+ weeks),1,0.6569514,0.5128304970332477
+The Big Knife #1,8 weeks (runs of 9+ weeks),1,0.9349327,0.5286009704280108
+Pippin #1,8 weeks (runs of 9+ weeks),0,0.38887346,0.47592101610295595
+The Nance #1,8 weeks (runs of 9+ weeks),1,0.7375085,0.5027498923722176
+The Trip to Bountiful #1,8 weeks (runs of 9+ weeks),0,0.77012444,0.5057133345666328
+I'll Eat You Last: A Chat With Sue Mengers #1,8 weeks (runs of 9+ weeks),1,0.5307172,0.4767002223383439
+Macbeth #4,8 weeks (runs of 9+ weeks),1,0.9579319,0.5052135758620472
+First Date #1,8 weeks (runs of 9+ weeks),1,0.89506805,0.5063878672956367
+Forever Tango #3,8 weeks (runs of 9+ weeks),1,0.9915066,0.5283310560995218
+Soul Doctor #1,8 weeks (runs of 9+ weeks),1,0.9741334,0.5404654949789974
+Romeo and Juliet #1,8 weeks (runs of 9+ weeks),1,0.95581007,0.5111066928826576
+Big Fish #1,8 weeks (runs of 9+ weeks),1,0.5506627,0.4903011398185144
+The Glass Menagerie #3,8 weeks (runs of 9+ weeks),1,0.4625442,0.4852235402408493
+The Winslow Boy #1,8 weeks (runs of 9+ weeks),1,0.8717395,0.5236136975190367
+A Night With Janis Joplin #1,8 weeks (runs of 9+ weeks),1,0.83810484,0.5063946026115418
+The Snow Geese #1,8 weeks (runs of 9+ weeks),1,0.9576365,0.5250888218261949
+Betrayal #2,8 weeks (runs of 9+ weeks),1,0.2173076,0.47147570507327996
+After Midnight #1,8 weeks (runs of 9+ weeks),0,0.69736135,0.4947254725874409
+Twelfth Night / Richard III #1,8 weeks (runs of 9+ weeks),1,0.4939159,0.4848631869011486
+A Gentleman's Guide to Love and Murder #1,8 weeks (runs of 9+ weeks),0,0.6290375,0.5062131072416288
+Macbeth #5,8 weeks (runs of 9+ weeks),1,0.9602977,0.5179057929364344
+No Man's Land / Waiting for Godot #1,8 weeks (runs of 9+ weeks),1,0.6152905,0.4861220820605266
+700 Sundays #2,8 weeks (runs of 9+ weeks),1,0.79237115,0.4647922497499912
+Beautiful: The Carole King Musical #1,8 weeks (runs of 9+ weeks),0,0.6289264,0.4784435253931573
+Machinal #1,8 weeks (runs of 9+ weeks),1,0.8626245,0.5278894327831029
+Outside Mullingar #1,8 weeks (runs of 9+ weeks),1,0.7864459,0.5034834431517593
+The Bridges of Madison County #1,8 weeks (runs of 9+ weeks),1,0.82013476,0.5066849708407203
+Rocky #1,8 weeks (runs of 9+ weeks),0,0.49531287,0.4906497965420439
+All The Way #1,8 weeks (runs of 9+ weeks),1,0.47539848,0.4837946900408511
+Mothers and Sons #1,8 weeks (runs of 9+ weeks),1,0.9356319,0.5180243897501037
+Les Miserables #3,8 weeks (runs of 9+ weeks),0,0.2550606,0.46467560526782836
+Aladdin #1,8 weeks (runs of 9+ weeks),0,0.24342978,0.4702715413101807
+If/Then #1,8 weeks (runs of 9+ weeks),0,0.4840147,0.4766755027264216
+A Raisin in the Sun #2,8 weeks (runs of 9+ weeks),1,0.2537051,0.46500391843229427
+Bullets Over Broadway #1,8 weeks (runs of 9+ weeks),1,0.437038,0.484403906107404
+The Realistic Joneses #1,8 weeks (runs of 9+ weeks),1,0.6198161,0.4915811254085135
+Cabaret #3,8 weeks (runs of 9+ weeks),0,0.5579837,0.4865953983519953
+Act One #1,8 weeks (runs of 9+ weeks),1,0.85679626,0.5063223246181132
+Of Mice and Men #1,8 weeks (runs of 9+ weeks),1,0.5876397,0.4798500536711198
+Hedwig and the Angry Inch #1,8 weeks (runs of 9+ weeks),0,0.5488109,0.4661023765870778
+Lady Day at Emerson's Bar and Grill #1,8 weeks (runs of 9+ weeks),0,0.88508034,0.4927004373228887
+Violet #1,8 weeks (runs of 9+ weeks),1,0.84691316,0.5113868223876247
+Casa Valentina #1,8 weeks (runs of 9+ weeks),1,0.8349638,0.5183157657667984
+The Cripple of Inishmaan #1,8 weeks (runs of 9+ weeks),1,0.935938,0.5035956270009524
+This Is Our Youth #1,8 weeks (runs of 9+ weeks),1,0.942074,0.5138740959270796
+You Can't Take It With You #1,8 weeks (runs of 9+ weeks),1,0.6005808,0.4968681345917292
+It's Only a Play #1,8 weeks (runs of 9+ weeks),0,0.22848997,0.4647717232594988
+The Country House #1,8 weeks (runs of 9+ weeks),1,0.91163063,0.5282866927770619
+The Curious Incident of the Dog in the Night-Time #1,8 weeks (runs of 9+ weeks),0,0.49302596,0.48019524086594345
+Love Letters #2,8 weeks (runs of 9+ weeks),1,0.92364776,0.52855079222826
+On the Town #2,8 weeks (runs of 9+ weeks),0,0.6025969,0.49279368039433047
+Disgraced #1,8 weeks (runs of 9+ weeks),1,0.70075476,0.5040288405343601
+The Last Ship #1,8 weeks (runs of 9+ weeks),1,0.94972676,0.502027953905864
+The Real Thing #2,8 weeks (runs of 9+ weeks),1,0.86151046,0.5011567125537038
+A Delicate Balance #2,8 weeks (runs of 9+ weeks),1,0.4457851,0.4872022587438741
+The River #1,8 weeks (runs of 9+ weeks),1,0.3911217,0.47567737722183684
+Side Show #2,8 weeks (runs of 9+ weeks),1,0.9085744,0.5044514604454233
+The Elephant Man #2,8 weeks (runs of 9+ weeks),1,0.3125547,0.4746894464652431
+Honeymoon in Vegas #1,8 weeks (runs of 9+ weeks),1,0.90350944,0.5007465190687946
+Constellations #1,8 weeks (runs of 9+ weeks),1,0.644894,0.49192270380999775
+Fish in the Dark #1,8 weeks (runs of 9+ weeks),1,0.2630739,0.4701635915645741
+The Audience #1,8 weeks (runs of 9+ weeks),1,0.4967749,0.46595661436309577
+On the Twentieth Century #1,8 weeks (runs of 9+ weeks),1,0.75549525,0.500918462030585
+The Heidi Chronicles #1,8 weeks (runs of 9+ weeks),1,0.9575013,0.5258203594649848
+Skylight #2,8 weeks (runs of 9+ weeks),1,0.5231561,0.4867521670107883
+Finding Neverland #1,8 weeks (runs of 9+ weeks),0,0.35746658,0.4659910537464313
+Hand to God #1,8 weeks (runs of 9+ weeks),0,0.82546663,0.5148011405103174
+The King and I #3,8 weeks (runs of 9+ weeks),0,0.42299905,0.48029737040006326
+An American in Paris #1,8 weeks (runs of 9+ weeks),0,0.24573462,0.46966387714608504
+Gigi #1,8 weeks (runs of 9+ weeks),1,0.97086763,0.5067506771137982
+Wolf Hall: Parts 1 & 2 #1,8 weeks (runs of 9+ weeks),1,0.8695753,0.49791122292289797
+It Shoulda Been You #1,8 weeks (runs of 9+ weeks),1,0.91851157,0.513478328889173
+Fun Home #1,8 weeks (runs of 9+ weeks),0,0.71502364,0.49557108442709336
+Something Rotten! #1,8 weeks (runs of 9+ weeks),0,0.6049552,0.4841344570858405
+The Visit #2,8 weeks (runs of 9+ weeks),1,0.9712084,0.5410755800787108
+Airline Highway #1,8 weeks (runs of 9+ weeks),1,0.93680257,0.5353049027044772
+An Act of God #1,8 weeks (runs of 9+ weeks),1,0.4611114,0.4810346957430236
+Amazing Grace #1,8 weeks (runs of 9+ weeks),1,0.9687952,0.5214756627639853
+Hamilton #1,8 weeks (runs of 9+ weeks),0,0.15155992,0.46263104288060986
+Spring Awakening #2,8 weeks (runs of 9+ weeks),1,0.98061275,0.5263169922103824
+Fool For Love #1,8 weeks (runs of 9+ weeks),1,0.9039971,0.517657809215256
+Old Times #1,8 weeks (runs of 9+ weeks),1,0.91670454,0.5100517552520676
+The Gin Game #2,8 weeks (runs of 9+ weeks),1,0.95178634,0.5185491572340228
+Dames at Sea #1,8 weeks (runs of 9+ weeks),1,0.9109117,0.5370688599277781
+Sylvia #1,8 weeks (runs of 9+ weeks),1,0.96206176,0.5114840321078478
+Therese Raquin #1,8 weeks (runs of 9+ weeks),1,0.894958,0.5088983158452799
+King Charles III #1,8 weeks (runs of 9+ weeks),1,0.7962942,0.4968757957108314
+On Your Feet! #1,8 weeks (runs of 9+ weeks),0,0.21426372,0.47413705138569345
+Allegiance #1,8 weeks (runs of 9+ weeks),1,0.91397965,0.5125242883533329
+Misery #1,8 weeks (runs of 9+ weeks),1,0.781751,0.49531199345563653
+A View from the Bridge #3,8 weeks (runs of 9+ weeks),1,0.8287244,0.5052191216913339
+China Doll #1,8 weeks (runs of 9+ weeks),1,0.7096113,0.4745272945922496
+Lord of the Dance: Dangerous Games #1,8 weeks (runs of 9+ weeks),1,0.9808816,0.5192721120795258
+The Color Purple #2,8 weeks (runs of 9+ weeks),0,0.40340286,0.48346213024668194
+School of Rock - The Musical #1,8 weeks (runs of 9+ weeks),0,0.15369187,0.46744743255556537
+Fiddler on the Roof #3,8 weeks (runs of 9+ weeks),0,0.21922854,0.4765516309408974
+Noises Off #2,8 weeks (runs of 9+ weeks),1,0.8778988,0.5008484570533989
+Our Mother's Brief Affair #1,8 weeks (runs of 9+ weeks),1,0.9343206,0.5326992516757508
+The Humans #1,8 weeks (runs of 9+ weeks),0,0.7428731,0.503396081647162
+Blackbird #1,8 weeks (runs of 9+ weeks),1,0.82900685,0.5060373539641809
+Disaster! #1,8 weeks (runs of 9+ weeks),1,0.9210518,0.5210833154382418
+She Loves Me #3,8 weeks (runs of 9+ weeks),1,0.708426,0.5052809375231132
+Bright Star #1,8 weeks (runs of 9+ weeks),1,0.87495124,0.5119708353334097
+Eclipsed #1,8 weeks (runs of 9+ weeks),1,0.9748562,0.526265635083762
+The Crucible #3,8 weeks (runs of 9+ weeks),1,0.78902847,0.4930362384271555
+"Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed #1",8 weeks (runs of 9+ weeks),1,0.5137814,0.48201179974178265
+Waitress #1,8 weeks (runs of 9+ weeks),0,0.45129308,0.4758346556864887
+The Father #2,8 weeks (runs of 9+ weeks),1,0.8696402,0.5224478446392576
+American Psycho #1,8 weeks (runs of 9+ weeks),1,0.9180392,0.5024157937534878
+Long Day's Journey Into Night #4,8 weeks (runs of 9+ weeks),1,0.91546744,0.49739735270144014
+Fully Committed #1,8 weeks (runs of 9+ weeks),1,0.88604337,0.5092364239547377
+Tuck Everlasting #1,8 weeks (runs of 9+ weeks),1,0.9615127,0.5217436338132003
+Cirque du Soleil Paramour #1,8 weeks (runs of 9+ weeks),0,0.75735384,0.4743809650688239
+An Act of God #2,8 weeks (runs of 9+ weeks),1,0.9463215,0.5251569243389309
+Cats #2,8 weeks (runs of 9+ weeks),0,0.7979952,0.48310615541877294
+"Holiday Inn, The New Irving Berlin Musical #1",8 weeks (runs of 9+ weeks),1,0.7626217,0.5069155027338708
+The Cherry Orchard #2,8 weeks (runs of 9+ weeks),1,0.9494171,0.522934570401171
+The Front Page #2,8 weeks (runs of 9+ weeks),1,0.3228217,0.4737592248554218
+Heisenberg #1,8 weeks (runs of 9+ weeks),1,0.89881337,0.509502843901762
+"Oh, Hello on Broadway #1",8 weeks (runs of 9+ weeks),1,0.8686811,0.5007726513294023
+The Encounter #1,8 weeks (runs of 9+ weeks),1,0.9743818,0.5334833925882027
+Falsettos #2,8 weeks (runs of 9+ weeks),1,0.66939086,0.49512110022286415
+Les Liaisons Dangereuses #3,8 weeks (runs of 9+ weeks),1,0.8539072,0.49751704663319024
+"Natasha, Pierre & The Great Comet of 1812 #1",8 weeks (runs of 9+ weeks),0,0.3262323,0.4739321453973706
+A Bronx Tale The Musical #1,8 weeks (runs of 9+ weeks),0,0.60102206,0.484133306979667
+In Transit #1,8 weeks (runs of 9+ weeks),1,0.75121343,0.5156070168559319
+Dear Evan Hansen #1,8 weeks (runs of 9+ weeks),0,0.33090466,0.47327193492995207
+The Present #1,8 weeks (runs of 9+ weeks),1,0.56749666,0.47952390841221926
+Jitney #1,8 weeks (runs of 9+ weeks),1,0.8870224,0.5094108680235074
+Sunset Boulevard #2,8 weeks (runs of 9+ weeks),1,0.8632964,0.475235318451909
+Sunday in the Park with George #3,8 weeks (runs of 9+ weeks),1,0.3456241,0.4699115280905307
+The Glass Menagerie #4,8 weeks (runs of 9+ weeks),1,0.95220566,0.5167350175636855
+Significant Other #1,8 weeks (runs of 9+ weeks),1,0.981682,0.5605017163885617
+Come From Away #1,8 weeks (runs of 9+ weeks),0,0.42076167,0.479220755421995
+The Price #3,8 weeks (runs of 9+ weeks),1,0.7525648,0.495495757943386
+Miss Saigon #2,8 weeks (runs of 9+ weeks),0,0.76972914,0.4899540928189546
+Sweat #1,8 weeks (runs of 9+ weeks),1,0.85900897,0.5129611335372288
+"Amelie, A New Musical #1",8 weeks (runs of 9+ weeks),1,0.94518584,0.5118245235907788
+The Play That Goes Wrong #1,8 weeks (runs of 9+ weeks),0,0.831844,0.510650240038964
+War Paint #1,8 weeks (runs of 9+ weeks),0,0.552374,0.48173116325915705
+Present Laughter #3,8 weeks (runs of 9+ weeks),1,0.587137,0.49443028372531056
+"Hello, Dolly! #2",8 weeks (runs of 9+ weeks),0,0.35973114,0.4568823840143531
+Groundhog Day #1,8 weeks (runs of 9+ weeks),0,0.64405495,0.4876912611935477
+Oslo #1,8 weeks (runs of 9+ weeks),1,0.7674209,0.4925469282628615
+Anastasia #1,8 weeks (runs of 9+ weeks),0,0.45449018,0.4740256081431897
+The Little Foxes #2,8 weeks (runs of 9+ weeks),1,0.8461636,0.506818626086687
+Bandstand #1,8 weeks (runs of 9+ weeks),1,0.81986696,0.4983000530660483
+"A Doll's House, Part 2 #1",8 weeks (runs of 9+ weeks),1,0.8090204,0.5196210223668926
+Charlie and the Chocolate Factory #1,8 weeks (runs of 9+ weeks),0,0.5320351,0.474297028129781
+Indecent #1,8 weeks (runs of 9+ weeks),1,0.94472635,0.5278172484528344
+Six Degrees of Separation #2,8 weeks (runs of 9+ weeks),1,0.9769761,0.5281426218083508
+1984 #1,8 weeks (runs of 9+ weeks),1,0.88260156,0.5173054373398994
+Marvin's Room #1,8 weeks (runs of 9+ weeks),1,0.94283617,0.532985826691094
+Michael Moore: The Terms of My Surrender #1,8 weeks (runs of 9+ weeks),1,0.97780627,0.5195221931757322
+Prince of Broadway #1,8 weeks (runs of 9+ weeks),1,0.9060718,0.5139594827854461
+Time and the Conways #1,8 weeks (runs of 9+ weeks),1,0.9345597,0.51537724850333
+Junk #1,8 weeks (runs of 9+ weeks),1,0.93413144,0.49757389311722944
+M. Butterfly #2,8 weeks (runs of 9+ weeks),1,0.96270764,0.5174734305718955
+The Band's Visit #1,8 weeks (runs of 9+ weeks),0,0.32172614,0.4679271755011789
+Springsteen On Broadway #1,8 weeks (runs of 9+ weeks),0,0.41300073,0.44644696337702316
+Latin History for Morons #1,8 weeks (runs of 9+ weeks),1,0.94317496,0.5066810729457811
+Meteor Shower #1,8 weeks (runs of 9+ weeks),1,0.49094972,0.4769254466191238
+Once On This Island #2,8 weeks (runs of 9+ weeks),0,0.57668126,0.496477236960904
+The Parisian Woman #1,8 weeks (runs of 9+ weeks),1,0.8784868,0.4926908083569141
+"SpongeBob SquarePants, The Broadway Musical #1",8 weeks (runs of 9+ weeks),0,0.1589468,0.47626346592452856
+The Children #1,8 weeks (runs of 9+ weeks),1,0.78995734,0.5223377533211521
+Farinelli and the King #1,8 weeks (runs of 9+ weeks),1,0.76120335,0.4820311829470127
+John Lithgow: Stories By Heart #1,8 weeks (runs of 9+ weeks),1,0.8207897,0.507395766476066
+Escape to Margaritaville #1,8 weeks (runs of 9+ weeks),1,0.8330227,0.4984045449206513
+Frozen #2,8 weeks (runs of 9+ weeks),0,0.20663413,0.4658445802566854
+Angels in America: A Gay Fantasia on National Themes #1,8 weeks (runs of 9+ weeks),1,0.86395854,0.4820711305906771
+Three Tall Women #1,8 weeks (runs of 9+ weeks),1,0.5211804,0.48382262779114055
+Lobby Hero #1,8 weeks (runs of 9+ weeks),1,0.80184543,0.5026901535770019
+Carousel #2,8 weeks (runs of 9+ weeks),0,0.36459023,0.4754858343163411
+My Fair Lady #2,8 weeks (runs of 9+ weeks),0,0.47753873,0.47951333915949096
+Mean Girls #1,8 weeks (runs of 9+ weeks),0,0.26649094,0.46831100788172086
+"Harry Potter and the Cursed Child, Parts One and Two #1",8 weeks (runs of 9+ weeks),0,0.17426881,0.45821759370375803
+Children of a Lesser God #1,8 weeks (runs of 9+ weeks),1,0.9369025,0.5181670620279822
+The Iceman Cometh #3,8 weeks (runs of 9+ weeks),1,0.6961462,0.4752089085184302
+Summer: The Donna Summer Musical #1,8 weeks (runs of 9+ weeks),0,0.38698173,0.4762489244373551
+Travesties #1,8 weeks (runs of 9+ weeks),1,0.86309564,0.5131041623153071
+Saint Joan #2,8 weeks (runs of 9+ weeks),1,0.95403785,0.5349374547102623
+The Boys in the Band #1,8 weeks (runs of 9+ weeks),1,0.41778684,0.4773213251891521
+Head Over Heels #1,8 weeks (runs of 9+ weeks),0,0.95861304,0.522887770838085
+Straight White Men #1,8 weeks (runs of 9+ weeks),1,0.9111191,0.5108912930846461
+Gettin' the Band Back Together #1,8 weeks (runs of 9+ weeks),1,0.98118675,0.5450071052368288
+Pretty Woman: The Musical #1,8 weeks (runs of 9+ weeks),0,0.41443318,0.47216341643825693
+Bernhardt/Hamlet #1,8 weeks (runs of 9+ weeks),1,0.8939379,0.5163285961708833
+The Nap #1,8 weeks (runs of 9+ weeks),1,0.94785815,0.5367195665938378
+The Lifespan of a Fact #1,8 weeks (runs of 9+ weeks),1,0.50177985,0.48383947104928615
+The Waverly Gallery #1,8 weeks (runs of 9+ weeks),1,0.8655683,0.5091011087431735
+The Ferryman #1,8 weeks (runs of 9+ weeks),0,0.5830482,0.4862025499391109
+American Son #1,8 weeks (runs of 9+ weeks),1,0.7585045,0.505053812833788
+King Kong #1,8 weeks (runs of 9+ weeks),0,0.5805174,0.48464395170966645
+Torch Song #1,8 weeks (runs of 9+ weeks),1,0.9302162,0.5344200721621167
+Mike Birbiglia's The New One #1,8 weeks (runs of 9+ weeks),1,0.9593953,0.5290294276356496
+The Prom #1,8 weeks (runs of 9+ weeks),0,0.8343274,0.5067571126442539
+The Cher Show #1,8 weeks (runs of 9+ weeks),0,0.3499623,0.47651530103844864
+To Kill A Mockingbird #1,8 weeks (runs of 9+ weeks),0,0.29271,0.4615138806488408
+Network #1,8 weeks (runs of 9+ weeks),0,0.2990422,0.4642806406377203
+Choir Boy #1,8 weeks (runs of 9+ weeks),1,0.7980803,0.5116542044047612
+True West #2,8 weeks (runs of 9+ weeks),1,0.7752754,0.503971040529371
+Be More Chill #1,8 weeks (runs of 9+ weeks),1,0.86728,0.502011516783713
+"Kiss Me, Kate #2",8 weeks (runs of 9+ weeks),1,0.8325698,0.4946125354998089
+King Lear #2,8 weeks (runs of 9+ weeks),1,0.8935978,0.5032913600072475
+Ain't Too Proud-The Life and Times of the Temptations #1,8 weeks (runs of 9+ weeks),0,0.32414734,0.46978675029105377
+Gary: A Sequel to Titus Andronicus #1,8 weeks (runs of 9+ weeks),1,0.9488608,0.5131740829754885
+What the Constitution Means to Me #1,8 weeks (runs of 9+ weeks),1,0.8652962,0.5052857333162626
+Burn This #2,8 weeks (runs of 9+ weeks),1,0.6325131,0.48601590607867906
+Hillary and Clinton #1,8 weeks (runs of 9+ weeks),1,0.9060601,0.5074990921257573
+Hadestown #1,8 weeks (runs of 9+ weeks),0,0.42411932,0.4771194257528362
+Oklahoma! #1,8 weeks (runs of 9+ weeks),0,0.7920121,0.49670174988879057
+Beetlejuice #1,8 weeks (runs of 9+ weeks),0,0.8146704,0.488452075250588
+Tootsie #1,8 weeks (runs of 9+ weeks),0,0.29505533,0.4756063314601626
+All My Sons #3,8 weeks (runs of 9+ weeks),1,0.91233,0.5052254582648575
+Ink #1,8 weeks (runs of 9+ weeks),1,0.8851727,0.5101960486890356
+Frankie and Johnny in the Clair de Lune #2,8 weeks (runs of 9+ weeks),1,0.9798932,0.5334914580916981
+Moulin Rouge! The Musical! #1,8 weeks (runs of 9+ weeks),0,0.23200755,0.4543800076092306
+Sea Wall/A Life #1,8 weeks (runs of 9+ weeks),1,0.8921755,0.49007433980766896
+Betrayal #3,8 weeks (runs of 9+ weeks),1,0.87789285,0.5034083727864812

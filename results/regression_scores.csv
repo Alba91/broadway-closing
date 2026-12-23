@@ -1,0 +1,5 @@
+model,r2,mae_log,typical_error_factor
+Training mean,0.0,0.627,1.87
+Ridge regression,0.244,0.567,1.76
+Random forest,0.182,0.608,1.84
+Gaussian process,0.341,0.513,1.67

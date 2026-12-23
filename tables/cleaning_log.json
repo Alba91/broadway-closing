@@ -1,0 +1,18 @@
+{
+  "raw_rows": 47524,
+  "dark_weeks_dropped": 59,
+  "zero_gross_or_seats_set_missing": 66,
+  "capacity_above_110pct_set_missing": 4,
+  "zero_theatre_size_imputed": 29,
+  "clean_rows": 47465,
+  "titles": 1121,
+  "runs": 1308,
+  "revival_runs": 187,
+  "left_censored_runs": 19,
+  "right_censored_runs": 28,
+  "runs_with_features": 1305,
+  "classification_sample": 1147,
+  "share_closing_26w": 0.713,
+  "share_closing_52w": 0.834,
+  "regression_sample": 981
+}

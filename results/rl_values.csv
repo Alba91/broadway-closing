@@ -1,0 +1,4 @@
+break_even_capacity,transitions,states_visited,agreement_with_dp,states_where_policy_closes,keep_all_musd,myopic_musd,q_learning_musd,q_learning_vs_keep_all,q_learning_vs_myopic
+0.6,30360,310,0.997,7,2346.0,2275.1,2346.7,0.7,71.6
+0.7,30360,310,0.984,33,1454.4,1430.6,1465.6,11.2,35.0
+0.8,30360,310,1.0,108,562.8,745.9,610.7,47.9,-135.2

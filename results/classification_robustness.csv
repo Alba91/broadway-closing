@@ -1,0 +1,5 @@
+model,n_test,base_rate,auc,balanced_accuracy,brier
+"Logit, 52-week horizon",356,0.837,0.842,0.727,0.228
+"Logit, without opening year",370,0.732,0.808,0.656,0.249
+"Logit, runs since 1997",370,0.732,0.793,0.747,0.187
+"Logit, since 1997, + gross/potential",370,0.732,0.794,0.749,0.187

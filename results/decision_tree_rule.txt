@@ -1,0 +1,19 @@
+|--- log_real_gross <= 12.83
+|   |--- cap_change <= -0.06
+|   |   |--- gross_growth <= 0.21
+|   |   |   |--- weights: [0.00, 38.35] class: 1
+|   |   |--- gross_growth >  0.21
+|   |   |   |--- weights: [25.34, 69.60] class: 1
+|   |--- cap_change >  -0.06
+|   |   |--- log_real_gross <= 12.08
+|   |   |   |--- weights: [28.72, 81.68] class: 1
+|   |   |--- log_real_gross >  12.08
+|   |   |   |--- weights: [103.04, 97.30] class: 0
+|--- log_real_gross >  12.83
+|   |--- log_seats <= 6.94
+|   |   |--- weights: [13.51, 25.57] class: 1
+|   |--- log_seats >  6.94
+|   |   |--- preview_weeks <= 1.50
+|   |   |   |--- weights: [21.96, 24.15] class: 1
+|   |   |--- preview_weeks >  1.50
+|   |   |   |--- weights: [195.94, 51.85] class: 0

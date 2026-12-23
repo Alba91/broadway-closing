@@ -1,0 +1,4 @@
+model,auc
+Features of notebook 03,0.806
+Features + cluster,0.804
+Cluster only,0.571

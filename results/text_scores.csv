@@ -1,0 +1,4 @@
+model,auc
+Naive Bayes on summaries only,0.594
+"Logistic regression, box office",0.806
+"Logistic regression, box office + text score",0.816

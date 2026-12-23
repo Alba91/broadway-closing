@@ -1,0 +1,1 @@
+{"n_train":777,"n_test":204,"alpha":62.102,"forest":"{'max_depth': 3, 'min_samples_leaf': 5}"}

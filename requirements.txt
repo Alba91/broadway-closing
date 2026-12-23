@@ -1,0 +1,11 @@
+# Exact versions that produced the numbers in the paper (tested with Python 3.12 and 3.13).
+# The random forest gives slightly different trees in other scikit-learn versions.
+pandas==2.3.3
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+lifelines==0.30.3
+torch==2.16.0
+jupyter
+nbconvert

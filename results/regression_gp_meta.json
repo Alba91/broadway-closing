@@ -1,0 +1,1 @@
+{"coverage_90":0.941,"median_low_weeks":5.6,"median_high_weeks":67.5,"kernel":"0.806**2 * RBF(length_scale=[1.92, 6.28, 6.75, 8.62, 2.51, 3.38, 2.6, 5.6, 28.1, 3.06, 5.27]) + WhiteKernel(noise_level=0.617)"}

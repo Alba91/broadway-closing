@@ -1,0 +1,327 @@
+% ADA 2026 semester project. Compiles with the SIAM class (Overleaf template
+% "Template for SIAM journals"); falls back to article for a local preview.
+\IfFileExists{siamart220329.cls}{%
+  \documentclass[onefignum,onetabnum]{siamart220329}%
+}{%
+  \documentclass[11pt]{article}
+  \usepackage[margin=1.15in]{geometry}
+  \usepackage{amsthm}
+  \newcommand{\headers}[2]{}
+  \newenvironment{keywords}{\par\smallskip\noindent\textbf{Key words.}\ }{\par}
+  \newenvironment{MSCcodes}{\par\noindent\textbf{MSC codes.}\ }{\par}
+}
+\usepackage{graphicx,booktabs,amsmath,amssymb,url}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{../figures/}}
+\newcommand{\tabdir}{../tables}
+
+\headers{Early box office and the closing of Broadway shows}{A. Levenishti}
+
+\title{Does early box office predict the closing of a Broadway show?}
+\author{Alexandre Levenishti\thanks{MSc in Finance, HEC Lausanne, University of Lausanne. Semester project, Advanced Data Analytics, Autumn 2026.}}
+
+\begin{document}
+\maketitle
+
+% ---------------------------------------------------------------------------
+\begin{abstract}
+Most Broadway productions close within a few months, and their producers must decide early whether to keep financing a run. Using 47{,}524 weeks of box-office data on every Broadway production from 1985 to 2020, I ask whether the first four weeks of a run predict that it closes within six months, in four steps. First, prediction is possible: after splitting titles into runs and removing censored ones, 1{,}147 runs remain, 71\% of which close within 26 weeks, and trained on runs that opened before 2010, a regularised logistic regression ranks later runs with an AUC of 0.81; a random forest, a neural network and $k$-nearest neighbours reach the same ceiling. Second, the signal is the level of revenue (gross, theatre size, share of seats sold, price), not the shape of the start: types of start found by clustering form a continuum and add nothing, an LSTM reading the weeks in order and the text of the show summaries do not improve significantly on the averages, and one week of data already gives an AUC of 0.77. Third, the length of a run is much harder to predict: a Gaussian process explains a third of its variance with trustworthy but wide intervals, and a Cox model that keeps the runs still playing in 2020 confirms the drivers. Fourth, once calibrated, the model supports better decisions than simple rules at every threshold from 0.30 to 0.95, and a weekly closing policy learned by Q-learning shows that waiting before abandoning a show has value when running costs are moderate. The largest errors are star-led limited engagements, which sell out and still close on schedule.
+\end{abstract}
+
+\begin{keywords}
+Broadway, box office, classification, logistic regression, random forest, clustering, cultural economics
+\end{keywords}
+
+\begin{MSCcodes}
+62H30, 62J12, 62P20
+\end{MSCcodes}
+
+% ---------------------------------------------------------------------------
+\section{Introduction}
+A Broadway production is a risky investment. Producers raise money to mount a show, pay the theatre, the cast and the crew every week, and recover their capital only if the show runs long enough. Most never get there: in the data used here, seven runs out of ten close within six months. The decisions that matter are therefore taken early: keep playing through a weak first month and wait for word of mouth, or close before losing more money?
+
+This project asks whether the box office of the first weeks contains an early-warning signal, using only what a producer knows after four weeks: attendance, prices, revenue and the theatre. The answer is built in four steps, each raised by the result of the previous one. First, can closing within six months be predicted at all? Second, if it can, what carries the signal: how much a show earns, or how its earnings move from week to week? Third, beyond whether a run closes, can we say how long it will last? Fourth, given how uncertain that answer is, what should a producer do with the prediction? Each step uses the methods of the course that fit it, and the conclusion answers the four questions in turn. The topic comes from my own background, as a stagehand at the Op\'era de Lausanne, the Op\'era national de Paris and the Th\'e\^atre de Vidy since 2018.
+
+% ---------------------------------------------------------------------------
+\section{The research question and the relevant literature}\label{sec:question}
+\paragraph{Question} Does a Broadway run's box-office performance in its first four weeks predict whether it closes within six months, and how long it will run? The question splits into four parts:
+\begin{enumerate}
+  \item \textbf{Can closing be predicted?} Given the first four weeks, can a model rank runs by their risk of closing within 26 weeks, out of sample and on later seasons, and does the answer depend on the model?
+  \item \textbf{What carries the signal?} Is the information in the level of the first weeks (how many seats are sold, at what price, in what theatre) or in their shape (building, fading), in the order of the weeks, or in what the show is about?
+  \item \textbf{How long will a run last?} How well can the length of a run be predicted as a number of weeks, how uncertain is that prediction, and do the conclusions hold when the runs still playing in 2020 are kept?
+  \item \textbf{What should a producer do?} Would a producer who acts on the model do better than one who follows a simple rule, and when is it worth waiting before closing a show?
+\end{enumerate}
+An answer either way is informative: if early box office does not predict closing, the decision rests on other information.
+
+\paragraph{Literature} The success of Broadway shows has been studied in marketing and cultural economics, mostly as a question of what explains longevity. Reddy, Swaminathan and Motley~\cite{reddy1998} model the number of performances of shows from the early 1980s and relate their success to critics' reviews and to characteristics of the production. Simonoff and Ma~\cite{simonoff2003} use survival models on productions from the 1990s and relate the length of a run to reviews, Tony Awards, the type of production and whether it is a revival; they define success as longevity, the same definition used here. Maddison~\cite{maddison2004} compares the longevity of revivals and new productions. Boyle and Chiou~\cite{boyle2009} study how weekly demand evolves over a run and estimate the value of a Tony Award. On the methodological side, the decision curve used in Section~\ref{sec:res-decision} comes from the evaluation of medical prediction models~\cite{vickers2006}, where a prediction is judged by the value of the decisions it supports rather than by its accuracy alone.
+
+A much larger literature forecasts film box office: Sharda and Delen~\cite{sharda2006} compare logistic regression, decision trees and neural networks to classify films into revenue classes from pre-release features such as genre, star value and the number of screens, and Eliashberg, Elberse and Leenders~\cite{eliashberg2006} review the field. Theatre differs in one way that matters here: a show has no fixed release window, so its length is itself the outcome. These studies use information partly known only later, such as awards, and fit their models on the whole sample. This project uses only box office available four weeks into the run, evaluates out of sample on later seasons, and asks explicitly whether the shape of the early weeks matters beyond their level. It has no reviews or awards, so its results are a lower bound on what early information can do.
+
+% ---------------------------------------------------------------------------
+\section{The methodology applied}\label{sec:method}
+\paragraph{Unit and features} The unit of observation is a \emph{run}: one continuous stay of a title on Broadway (Section~\ref{sec:data} explains how runs are built). For each run, eleven features are computed from its first four weeks only: the average capacity (share of seats sold), the change in capacity between week 1 and week 4, the log of the average weekly gross in 2020 dollars, the log growth of the gross between week 1 and week 4, the log of the average real ticket price, the log of the theatre's size, the number of preview weeks among the first four, the number of performances and previews per week, an indicator for the return of a title already seen since 1985, an indicator for an opening in November or December, and the opening year.
+
+\paragraph{Validation} Every model is trained on the runs that opened before 2010 and evaluated once on the runs that opened from 2010 on. Hyperparameters are chosen by five-fold time-series cross-validation within the training runs. A random split would let the model learn from later seasons, which no producer can do. Because one cut could be lucky, a rolling-origin check repeats the exercise with cuts in 2005, 2008, 2010 and 2012, each tested on the next five years of openings. As the opening year is a feature and every test year lies outside the training range, the models are also refitted without it.
+
+\subsection{Predicting closing}
+The target is $y_i = 1$ if run $i$ lasts 26 weeks or less. The baseline is a logistic regression~\cite{islp},
+\[
+  \Pr(y_i = 1 \mid x_i) = \frac{1}{1 + \exp\bigl(-(\beta_0 + x_i^\top \beta)\bigr)},
+\]
+fitted on standardised features with an $\ell_2$ penalty $C$ chosen by cross-validation over a grid from $10^{-4}$ to 10, and balanced class weights, so that the minority class (runs that survive) is not ignored. It is the simplest model that fits the question and its coefficients are readable. To test whether the answer depends on the model, four classifiers see the same eleven features and are tuned in the same way: a random forest~\cite{breiman2001} of 500 trees, a neural network (multilayer perceptron with an $\ell_2$ penalty), $k$-nearest neighbours and a shallow decision tree, kept to depth 3 so that its rule can be read.
+
+Since 71\% of runs close, a model that always predicts ``closes'' is right 71\% of the time, so the main metric is the AUC: the probability that the model ranks a closing run above a surviving one (0.5 is no information, 1 a perfect ranking). I also report the balanced accuracy and the Brier score, bootstrap intervals (2{,}000 resamples of the test runs), standardised coefficients and the forest's permutation importance. Differences in AUC between two models are tested with the same bootstrap.
+
+\subsection{Level or shape}
+Four approaches look for information beyond the level of the first weeks. (i) \emph{Types of start.} Each start is described by its capacity in weeks 1 to 4 and the log change of its real gross in weeks 3 and 4 relative to week 2 (week 1 is often a partial week of previews). The standardised vectors are grouped with $k$-means, with $k$ chosen by comparing the silhouette score with the BIC of a Gaussian mixture for $k$ from 2 to 6, on training runs only; the cluster indicators are then added to the logistic regression. A principal component analysis, hierarchical clustering (Ward, complete and average linkage, cut at three clusters) and DBSCAN, which finds dense groups without being told how many, test whether these types are natural groups. (ii) \emph{The order of the weeks.} An LSTM~\cite{hochreiter1997} reads the first weeks one by one (capacity, gross, price, previews, shows) together with the static features; five networks with different seeds are averaged, with early stopping on the last 20\% of the training runs. (iii) \emph{What the show is about.} The show summaries are turned into TF-IDF features and classified with multinomial naive Bayes; its out-of-fold score is added to the logistic regression. (iv) \emph{How early.} The logistic regression is refitted with features from the first 1, 2, 3, 4, 6 and 8 weeks, on a fixed sample of runs that played at least nine weeks: if the shape of the start mattered, one week, which has no shape, should predict poorly.
+
+\subsection{Run length}
+The target is $\log \min(L_i, 260)$, the log run length top-coded at five years. A ridge regression is compared with a random forest, the training mean and a Gaussian process~\cite{rasmussen2006} with a radial basis kernel with one length scale per feature plus white noise, fitted by marginal likelihood. The GP gives each test run a 90\% predictive interval, whose coverage is checked. The metrics are the out-of-sample $R^2$ and $\exp(\text{MAE})$, a typical multiplicative error.
+
+The regression must drop the runs whose length is not yet known. The survival analysis keeps them: the run length $T_i$ is censored for runs still playing in March 2020. Kaplan--Meier estimates of $S(t) = \Pr(T > t)$ are computed by type of start and compared with a log-rank test. A Cox model,
+\[
+  h_i(t) = h_0(t)\exp(x_i^\top \gamma),
+\]
+relates the weekly hazard of closing to the eleven standardised features; $\exp(\gamma_j)$ is a hazard ratio. A small ridge penalty (0.01) stabilises the estimation. The model is evaluated on later runs with Harrell's C-index, the share of comparable pairs whose closing order is right, and the proportional hazards assumption is tested on Schoenfeld residuals.
+
+\subsection{From prediction to decision}
+A producer needs probabilities, not only a ranking. Class weights distort probabilities, so the logistic regression is refitted without weights (penalty chosen by log-loss) and its calibration checked. If the producer acts (plans the closing) when the predicted probability exceeds a threshold $t$, the net benefit per run is~\cite{vickers2006}
+\[
+  \mathrm{NB}(t) = \frac{\mathrm{TP}}{n} - \frac{\mathrm{FP}}{n}\,\frac{t}{1-t},
+\]
+where TP and FP count runs flagged that close and that would have survived. The ratio $t/(1-t)$ says how many times worse it is to give up a would-be survivor than to keep financing a run that will close. The model is useful if its net benefit exceeds both acting on every run and acting on none.
+
+This decision is taken once, after week 4. In practice a producer can close in any week, and closing is irreversible and ends the cash flows: it is an option to abandon, and choosing when to exercise it is an optimal stopping problem, solved here with Q-learning~\cite{sutton2018}. The data contain no costs, so the weekly profit is assumed to be $(\text{capacity} - \phi)$ times the run's full-house gross, where $\phi$ is a break-even capacity (60\%, 70\% or 80\%). A state combines the week of the run, the capacity of the last two weeks, its trend and the type of start (315 states). Closing is worth zero; Q-learning learns the value of continuing (weekly discount 0.995) from the observed transitions of the training runs, and the same values are computed exactly by dynamic programming as a check. On the test runs, the learned policy decides every week and is compared with keeping every run and with a myopic rule that closes as soon as the show loses money.
+
+% ---------------------------------------------------------------------------
+\section{The data set: its source, and how it was cleaned}\label{sec:data}
+\paragraph{Source} The data are the weekly grosses of all Broadway productions from the week ending 9 June 1985 to the week ending 1 March 2020, collected from Playbill, which publishes the figures of the Broadway League, and released by the TidyTuesday project on 28 April 2020~\cite{tidytuesday}. The TidyTuesday repository is released under the CC0 1.0 licence. Each row is one show in one week: gross and potential gross, average and top ticket price, seats sold, theatre size, capacity, performances and previews. A monthly CPI in the same release expresses money in 2020 dollars, and a short summary of each title is used for the text analysis (16\% of runs have none). The raw file has 47{,}524 show-weeks, 1{,}122 titles and 58 theatres. The data stop less than two weeks before the Broadway shutdown of March 2020, so no closing in the sample is due to the pandemic.
+
+\paragraph{Cleaning} Table~\ref{tab:sample} in Appendix~\ref{app:extra} lists every step and its count.
+\begin{itemize}
+  \item \emph{Dark weeks.} 59 weeks have neither performances nor previews; they are dropped.
+  \item \emph{Recording errors.} 66 weeks with performances but zero gross or seats sold, and four weeks with a capacity above 110\%, are set to missing; 29 zero theatre sizes are replaced by the theatre's median.
+  \item \emph{Structural missing values.} The potential gross is not reported before 1997. Missing by design, it is never imputed, and the gross-to-potential ratio is only used in a robustness check on runs since 1997.
+  \item \emph{Inflation.} Grosses and prices are deflated with the CPI and enter the models in logs. Real extreme prices are kept: the highest, about \$500, is \emph{Springsteen on Broadway}.
+\end{itemize}
+
+\paragraph{From titles to runs} A title is not a run. \emph{A Christmas Carol}, \emph{A Streetcar Named Desire} or \emph{Cabaret} come back to Broadway years apart, so a gap of more than eight weeks between two weeks of the same title starts a new run; shorter gaps, such as a holiday break, stay within the run. After cleaning, 1{,}121 titles remain (one title, \emph{Basia on Broadway}, has only dark weeks), and they form 1{,}308 runs, 187 of which are returns of a title already seen since 1985. The length of a run is the number of calendar weeks from its first to its last week.
+
+\paragraph{Censoring} The 19 runs already playing in June 1985 are dropped. For the classification, a run must have opened at least 26 weeks before the end of the data, so that its outcome is known, and played at least five weeks, so that four weeks of features exist before the outcome. The classification sample has 1{,}147 runs, 71.3\% of which close within 26 weeks (83.4\% within 52 weeks); Figure~\ref{fig:length} in Appendix~\ref{app:extra} shows the distribution of run lengths. For the regression, a run must have opened at least 260 weeks before the end of the data, which leaves 981 runs; 2\% of them reach the five-year cap. The survival analysis needs no such filter: it keeps all 1{,}167 runs with an observed opening and at least five weeks, including 24 runs still playing in March 2020, which enter as censored observations.
+
+
+% ---------------------------------------------------------------------------
+\section{The implementation}\label{sec:impl}
+The project is written in Python with pandas, scikit-learn~\cite{pedregosa2011}, lifelines~\cite{lifelines}, PyTorch and matplotlib, with the exact versions in \texttt{requirements.txt}; a full run takes about five minutes in the course's Nuvolos workspace, without a GPU. Each stage is a notebook that runs top to bottom in a fresh kernel: \texttt{01} downloads the data, \texttt{02} cleans it and builds runs and features, \texttt{03}--\texttt{05} fit the classifiers, the clustering and its checks, and the regressions, \texttt{06}--\texttt{08} measure the weeks needed, the survival model and the decision analysis, \texttt{09}--\texttt{11} fit the LSTM, the text model and the Q-learning policy, and \texttt{12} produces every figure and table of the paper. Cleaning rules, runs, features, samples, the train/test split, the clustering and the logistic regression set-up are defined once in \texttt{src/broadway.py}, so each choice (the eight-week gap, the four feature weeks, the 26-week horizon, the 2010 split, the seed) is set in one place.
+
+Three choices protect the evaluation: standardisation is learned inside each pipeline on training folds only; cross-validation uses \texttt{TimeSeriesSplit} on runs sorted by opening date; and anything using information after week 4 (the capacity paths in Figure~\ref{fig:clusters}) is descriptive only. The selected logistic penalty is $C = 0.001$, strong regularisation but inside the grid (cross-validated AUC 0.754); the forest keeps very shallow trees (depth 3, cross-validated AUC 0.749), a first sign of little non-linear structure; the ridge penalty is $\alpha = 62$.
+
+% ---------------------------------------------------------------------------
+\section{Results}\label{sec:results}
+The results follow the four questions. The test runs are the 370 runs that opened between 2010 and 2019, of which 73.2\% close within 26 weeks; because the same test runs are used to compare many models, a difference in AUC of 0.02 or less, which lies inside every bootstrap interval of a difference reported below, is not treated as a finding.
+
+\subsection{Can closing be predicted?}\label{sec:res-predict}
+Yes. Table~\ref{tab:models} (and Figure~\ref{fig:roc} in Appendix~\ref{app:extra}) reports the performance on the test runs. The logistic regression reaches an AUC of 0.806 (95\% bootstrap interval 0.754 to 0.853). The random forest reaches 0.808 (0.757 to 0.857), the difference with the logistic regression lying between $-0.020$ and $+0.027$ with 95\% confidence; the neural network reaches 0.808 and $k$-nearest neighbours 0.800. Four models of very different flexibility hit the same ceiling, which is a result in itself: the information is in the data, not in the model, and the relation between the features and closing is close to linear in the log variables. The balanced accuracy and Brier score differ mainly because the logit's strong penalty pulls its probabilities towards one half (Section~\ref{sec:res-decision}).
+
+\begin{table}[!htbp]
+  \caption{All classifiers on the 370 test runs (opening 2010--2019; base rate 0.732). Balanced accuracy and Brier score are not reported for the two averaged or stacked models.}\label{tab:models}
+  \centering\small
+  \input{\tabdir/tab10_models.tex}
+\end{table}
+
+\paragraph{Is the signal real?} Three checks guard against a lucky result (Tables~\ref{tab:clf} and~\ref{tab:rolling} in Appendix~\ref{app:extra}). Without the opening year the AUC is 0.808: the signal is not a calendar trend. With four different cuts, the AUC of the logistic regression ranges from 0.753 (tested on 2008--2012) to 0.811 (2012--2016), and in every period the forest and the model without the opening year are within 0.005 of it: the signal is stable over time, but 0.81 on the main split is at the top of that range, so 0.75 to 0.81 is the honest expectation. With a 52-week horizon the AUC rises to 0.842.
+
+\paragraph{What the models use} Figure~\ref{fig:drivers} in Appendix~\ref{app:extra} shows that the logistic regression and the forest agree: a higher real weekly gross, a larger theatre, a higher capacity, higher prices and a rising capacity over the first month all lower the probability of closing. The opening year raises it slightly: later runs are more likely to close early at equal box office, which may reflect the growth of runs planned as short engagements. The seasonal opening, the number of performances and the growth of the gross play almost no role. Because the logistic coefficients are strongly shrunk, their sizes should be read as a ranking, not as marginal effects. The depth-3 tree is weaker (AUC 0.706) but turns this into a rule a producer can read. Its best branch is a run grossing more than about \$374{,}000 a week in its first month (2020 dollars), in a theatre of more than about 1{,}030 seats, with at least two weeks of previews: 39\% of such training runs close within six months (50\% in the test period), against 69\% to 100\% in every other branch.
+
+\paragraph{Where the model fails} Among the ten test runs that the logistic regression considers least likely to close but that did close within 26 weeks are \emph{Hugh Jackman, Back on Broadway} (2011, 10 weeks), \emph{Lucky Guy} (2013), the revival of \emph{Glengarry Glen Ross} (2012), \emph{Betrayal} (2013) and \emph{The Audience} (2015). All sold out, with capacities near 100\%, and all closed early because they were \emph{limited engagements}: shows built around a film or stage star, booked for a fixed number of weeks. For these runs, closing is a plan, not a failure. The data do not say which runs were planned to be short, and this is the main limit of the model.
+
+Every variable the models rely on measures a level: how much, how full, how expensive. This raises the second question: is the level all there is, or does the way a start unfolds add something the averages miss?
+
+\subsection{What carries the signal: level or shape?}\label{sec:res-shape}
+Four approaches look for information beyond the level, and all four come back with the same answer.
+
+\paragraph{Types of start} The silhouette score prefers $k=2$ (0.379) and the mixture's BIC $k=4$; I keep $k=3$, which separates an interpretable third group at a small cost (silhouette 0.355). Figure~\ref{fig:clusters} (and Table~\ref{tab:clusters} in Appendix~\ref{app:extra}) describes a \emph{strong start} (capacity about 85\%, flat; 62\% close), a \emph{building} start (capacity from 56\% to 72\%, gross up 64\% from week 2 to 4; 69\% close) and a \emph{weak start} (about 53\% falling to 49\%; 88\% close). The types differ in their closing rates, but they do not improve the prediction: adding the cluster indicators to the logistic regression moves the test AUC from 0.806 to 0.804, and the clusters alone reach only 0.571. The information in the type of start is the information in its level, which the averages already contain.
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=\textwidth]{fig4_clusters.pdf}
+  \caption{Left: cluster centres in weeks 1--4. Right: mean capacity of the runs still playing in each cluster over 26 weeks; the grey band marks the four weeks used by the models. The right panel is descriptive only.}\label{fig:clusters}
+\end{figure}
+
+The types are not even natural groups (Figure~\ref{fig:checks} and Table~\ref{tab:checks} in Appendix~\ref{app:extra}). $k$-means and the mixture agree only moderately (adjusted Rand index 0.34). The first two principal components carry 85\% of the variance, capacity level (57\%) and sales growth (28\%), so the starts live on a plane. Ward hierarchical clustering roughly recovers the $k$-means groups (adjusted Rand index 0.61), but complete and average linkage, and DBSCAN at every radius tried, find one large group plus a few outliers. The starts form a continuum, and the clusters are a convenient way to cut it, not a discovery of distinct kinds of show. The test runs also show a change in the market: 324 of the 370 recent runs fall in the strong-start cluster (57\% of training runs), yet the share closing within six months rose, which is consistent with, though it does not prove, the growth of limited engagements.
+
+\paragraph{The order of the weeks} The clusters summarise the shape with six numbers; the LSTM reads the weeks one by one and can use any pattern in their order. It is the strongest test of the shape hypothesis. On the same runs it reaches an AUC of 0.818 with four weeks (logit 0.806) and 0.855 with eight weeks (logit 0.843), but both gains fall within noise: the 95\% bootstrap intervals of the difference run from $-0.006$ to $+0.031$ and from $-0.016$ to $+0.039$ (Table~\ref{tab:lstm} in Appendix~\ref{app:extra}), and single networks vary from 0.804 to 0.827 with the seed alone.
+
+\paragraph{What the show is about} The text of the summaries alone predicts closing poorly (AUC 0.594), and adding its score to the logistic regression moves the AUC from 0.806 to 0.816 (interval of the gain $-0.006$ to $+0.026$). The words it relies on are telling: \emph{play}, \emph{family}, \emph{prize winning} and \emph{death} point to early closings, \emph{score}, \emph{jazz} and \emph{starring} to long runs. The text mostly separates straight plays, often limited revivals, from musicals, which is exactly the distinction the box office lacks and the source of the largest errors above; but the summaries are too short and too often missing to carry much.
+
+\paragraph{How early} If the shape of a start carried the signal, one week of data, which has no shape, should predict poorly. It does not (Figure~\ref{fig:weeks} in Appendix~\ref{app:extra}): on a fixed sample of 996 runs that played at least nine weeks (658 for training, 338 for testing), one week already gives an AUC of 0.772, four weeks 0.800 and eight weeks 0.843. Most of what the box office can say is said in the first week; more weeks mainly measure the same level more precisely, at the cost of financing more weeks of a show that may be failing.
+
+The answer to the second question is therefore the level. How many seats are sold, at what price and in what theatre says nearly everything; whether the start is building or fading, the order of the weeks and the summaries add nothing that survives the noise. Knowing \emph{whether} a run will close, the next question is \emph{when}.
+
+\subsection{How long will a run last?}\label{sec:res-length}
+Table~\ref{tab:reg} reports the prediction of the run length for the 204 test runs that opened between 2010 and March 2015. The ridge regression explains 24\% of the out-of-sample variance of the log length, against zero for the training mean, and its typical error is a factor of 1.76, against 1.87 for the training mean. The random forest is again no better ($R^2 = 0.18$), but the Gaussian process is: it explains 34\% of the variance, with a typical error of a factor of 1.67. The coefficients have the same signs as in the classification: higher prices, higher gross, higher and rising capacity and more preview weeks go with longer runs, and later opening years with shorter ones.
+
+\begin{table}[!htbp]
+  \caption{Regression of the log run length (top-coded at 260 weeks) on the test runs. The typical error factor is $\exp(\mathrm{MAE})$.}\label{tab:reg}
+  \centering\small
+  \input{\tabdir/tab4_regression.tex}
+\end{table}
+
+The main contribution of the Gaussian process is honesty about uncertainty (Figure~\ref{fig:gp}): 94\% of the test runs fall inside their 90\% interval, so the intervals are trustworthy, but the typical interval runs from 6 to 68 weeks. Its length scales single out capacity, price and previews as the features that matter and ignore revivals. The ridge predictions are compressed between about 7 and 60 weeks (Figure~\ref{fig:reg} in Appendix~\ref{app:extra}) and never predict a long-running hit. Predicting how long is much harder than predicting whether.
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.6\textwidth]{fig10_gp_intervals.pdf}
+  \caption{Gaussian process predictions of the run length with 90\% intervals, for the 204 test runs sorted by prediction (log scale).}\label{fig:gp}
+\end{figure}
+
+\paragraph{Keeping the runs still playing} The regression drops every run whose length is not yet known. The survival analysis keeps them and confirms the picture. The Kaplan--Meier curves (Figure~\ref{fig:km} in Appendix~\ref{app:extra}) show how the types of start live: half of the weak starters have closed after 11 weeks, against 15 weeks for the building starts and 18 weeks for the strong starts; after 26 weeks, 11\%, 28\% and 34\% of them are still playing (log-rank $p < 10^{-26}$). The types describe the life of a run well, even though, as Section~\ref{sec:res-shape} showed, they add nothing to a prediction that already uses the averages. The Cox model (Table~\ref{tab:cox} in Appendix~\ref{app:extra}) points to the same drivers: a one-standard-deviation higher real ticket price lowers the weekly hazard of closing by a third (hazard ratio 0.66), and higher capacity, rising capacity, a larger theatre and more preview weeks all lower it by 15 to 20\%. A later opening year raises it by 18\%, and a revival by 9\%. The weekly gross has a hazard ratio of 1.00: once capacity, theatre size and price are in the model, the gross, which is close to their product, adds nothing. No feature violates the proportional hazards assumption at the 5\% level (smallest $p$-value 0.08, for the opening year). On the 390 test runs, 20 of which are censored, the C-index is 0.698 (0.687 in training), lower than the classification AUC because it must also order the long runs, which the regression already found hard.
+
+The model can say which runs are at risk, but not precisely when they will close. A producer must therefore decide under real uncertainty, which is the last question.
+
+\subsection{What should a producer do?}\label{sec:res-decision}
+\paragraph{Probabilities before decisions} The left panel of Figure~\ref{fig:decision} shows why the decision step needs care. The baseline logistic regression ranks well but its probabilities are wrong: it predicts on average a 48\% chance of closing when 73\% of the test runs close, because the class weights and the strong penalty pull every probability towards one half. Refitted without weights, the logistic regression keeps the same ranking (AUC 0.807) and becomes well calibrated: its mean prediction is 71\%, and its Brier score falls from 0.238 to 0.152.
+
+\paragraph{A decision after four weeks} The right panel of Figure~\ref{fig:decision} shows the decision curve of the calibrated model. Acting on every run only makes sense at low thresholds; its net benefit turns negative above $t = 0.73$. The model beats both simple rules at every threshold from 0.30 to 0.95. At $t = 0.8$ (giving up a would-be survivor four times as costly as financing a failure), acting on every run has a net benefit of $-0.34$ per run, the model $+0.20$.
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=\textwidth]{fig8_decision.pdf}
+  \caption{Left: calibration of the two logistic regressions on the test runs (five bins of equal size). Right: net benefit of acting when the predicted probability of closing exceeds the threshold $t$, for the calibrated model and for the two simple rules.}\label{fig:decision}
+\end{figure}
+
+\paragraph{In dollars} The net benefit is in abstract units, and the data contain no costs. As an illustration only, assume that a run that will close loses 15\% of its weekly gross in every week after week 4 that it keeps playing, and that a run that will survive earns 15\% of its weekly gross in every week after week 4, counted over at most a year. The test runs gross on average \$543{,}000 a week in their first month (2020 dollars). Under these assumptions (Table~\ref{tab:dollars} in Appendix~\ref{app:extra}), closing every run whose calibrated probability exceeds $t = 0.7$ would have closed 217 of the 370 test runs, 195 of which did close within six months, and saved about \$47 million in total against keeping every run open. A threshold of 0.5 would lose \$90 million, because it closes too many future survivors whose profits run for a year. The ranking of thresholds is the same with margins of 10\% or 20\%; only the amounts scale. The value of the model lies in being selective.
+
+\paragraph{The option to abandon} A decision taken once after week 4 ignores what Section~\ref{sec:res-length} found: the outcome stays uncertain for weeks, and new information arrives every week. Table~\ref{tab:rl} lets the producer decide every week. The Q-learning values agree with dynamic programming in 98 to 100\% of the visited states, which checks the implementation. With a break-even capacity of 70\%, the learned policy closes only shows whose capacity is low early in the run, and waits longer later on (Figure~\ref{fig:rl}). On the test runs it earns \$11 million more than keeping every run and \$35 million more than the myopic rule, which closes shows that would have recovered: waiting has value. With a break-even of 60\%, Q-learning and keeping every run are equivalent, while the myopic rule earns \$71 million less. With a break-even of 80\%, however, almost every show loses money and the myopic rule beats the learned policy by \$135 million. The likely reason is the data: they only show what happened under producers' own decisions, so the weeks observed at low capacity belong to shows their producers chose to keep, and the policy learned from them is too optimistic. Like the dollar figures, these amounts rest on an assumed cost structure; what they show robustly is that the value of waiting depends on how expensive a show is to run.
+
+\begin{table}[!htbp]
+  \caption{Total weekly profit on the test runs (millions of 2020 dollars) under three closing policies, for three assumed break-even capacities. Agreement: share of visited states where Q-learning and dynamic programming choose the same action.}\label{tab:rl}
+  \centering\small
+  \resizebox{\textwidth}{!}{\input{\tabdir/tab13_rl.tex}}
+\end{table}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.5\textwidth]{fig11_rl_policy.pdf}
+  \caption{Share of visited states in which the policy learned by Q-learning closes the show, by week and recent capacity (break-even capacity 70\%).}\label{fig:rl}
+\end{figure}
+
+% ---------------------------------------------------------------------------
+\section{Conclusion}\label{sec:conclusion}
+\emph{Can closing be predicted?} Yes. Four weeks of box office rank runs from 2010 to 2019 by their risk of closing within six months with an AUC of about 0.81, and 0.75 to 0.81 across periods. A logistic regression, a random forest, a neural network and $k$-nearest neighbours reach the same ceiling: the signal is in the data, and it is close to linear.
+
+\emph{What carries the signal?} The level of revenue: how many seats are sold, at what price, in what theatre. Four independent tests of the alternative find nothing beyond it. The types of start are a continuum and add no information; an LSTM reading the weeks in order does not improve significantly on the averages; the summaries point at the right missing information, plays against musicals, but are too thin to help; and one week, which has no shape, already gives an AUC of 0.77.
+
+\emph{How long will a run last?} This is much harder. The best model, a Gaussian process, explains a third of the variance of the log length, with intervals that are trustworthy (94\% coverage) but wide, typically 6 to 68 weeks. A Cox model that keeps the runs still playing in 2020 confirms that price, capacity and theatre size drive the weekly risk of closing.
+
+\emph{What should a producer do?} Use calibrated probabilities, not rankings, and be selective: the calibrated model supports better decisions than either simple rule across the whole range of trade-offs examined, and in a stylised dollar example a high threshold saves money while a low one loses it. Because the outcome stays uncertain for weeks, closing is an option worth exercising carefully: a weekly policy learned by Q-learning shows that waiting has value when running costs are moderate, but not when they are high.
+
+The main limitation shows in the largest errors: star-led limited engagements sell out and still close on schedule, and the data contain no planned run length, type of show, reviews or awards~\cite{reddy1998,simonoff2003}. Adding them, and survival models that update the risk each week, are the natural next steps. For a producer, the lesson is simple: how many seats are sold and at what price says most of what early box office can say, and it says it early.
+
+% ---------------------------------------------------------------------------
+\begin{thebibliography}{9}
+\bibitem{boyle2009} M.~Boyle and L.~Chiou, \emph{Broadway productions and the value of a Tony Award}, Journal of Cultural Economics, 33 (2009).
+\bibitem{breiman2001} L.~Breiman, \emph{Random forests}, Machine Learning, 45 (2001), pp.~5--32.
+\bibitem{islp} G.~James, D.~Witten, T.~Hastie, R.~Tibshirani, and J.~Taylor, \emph{An Introduction to Statistical Learning, with Applications in Python}, Springer, 2023.
+\bibitem{maddison2004} D.~Maddison, \emph{Are there too many revivals on Broadway? A stochastic dominance approach}, Journal of Cultural Economics, 28 (2004).
+\bibitem{pedregosa2011} F.~Pedregosa et al., \emph{Scikit-learn: Machine learning in Python}, Journal of Machine Learning Research, 12 (2011), pp.~2825--2830.
+\bibitem{reddy1998} S.~K.~Reddy, V.~Swaminathan, and C.~M.~Motley, \emph{Exploring the determinants of Broadway show success}, Journal of Marketing Research, 35 (1998), pp.~370--383.
+\bibitem{simonoff2003} J.~S.~Simonoff and L.~Ma, \emph{An empirical study of factors relating to the success of Broadway shows}, The Journal of Business, 76 (2003), pp.~135--150.
+\bibitem{eliashberg2006} J.~Eliashberg, A.~Elberse, and M.~A.~A.~M.~Leenders, \emph{The motion picture industry: critical issues in practice, current research, and new research directions}, Marketing Science, 25 (2006), pp.~638--661.
+\bibitem{sharda2006} R.~Sharda and D.~Delen, \emph{Predicting box-office success of motion pictures with neural networks}, Expert Systems with Applications, 30 (2006), pp.~243--254.
+\bibitem{hochreiter1997} S.~Hochreiter and J.~Schmidhuber, \emph{Long short-term memory}, Neural Computation, 9 (1997), pp.~1735--1780.
+\bibitem{rasmussen2006} C.~E.~Rasmussen and C.~K.~I.~Williams, \emph{Gaussian Processes for Machine Learning}, MIT Press, 2006.
+\bibitem{sutton2018} R.~S.~Sutton and A.~G.~Barto, \emph{Reinforcement Learning: An Introduction}, 2nd ed., MIT Press, 2018.
+\bibitem{lifelines} C.~Davidson-Pilon, \emph{lifelines: survival analysis in Python}, Journal of Open Source Software, 4 (2019), p.~1317.
+\bibitem{vickers2006} A.~J.~Vickers and E.~B.~Elkin, \emph{Decision curve analysis: a novel method for evaluating prediction models}, Medical Decision Making, 26 (2006), pp.~565--574.
+\bibitem{tidytuesday} TidyTuesday project, \emph{Broadway weekly grosses}, release of 28 April 2020, \url{https://github.com/rfordatascience/tidytuesday/tree/master/data/2020/2020-04-28}. Data from Playbill and The Broadway League.
+\end{thebibliography}
+
+% ---------------------------------------------------------------------------
+\appendix
+\section{Declaration of tools used}
+Claude (Anthropic), an AI assistant, was used throughout this project to compare candidate data sets, to write the code of \texttt{src/broadway.py}, the notebooks and \texttt{run\_all.sh} (each file states at its top what was requested), to help draft this paper and the README, and to review the code against the course requirements. I chose the research question and the data, decided which analyses to keep, and ran every notebook; every number in the paper was checked against the notebook output. No code was taken from other sources. Python libraries (pandas, NumPy, SciPy, scikit-learn, lifelines, PyTorch, matplotlib, Jupyter) were used as intended, and the paper was typeset in Overleaf with the SIAM template. I am responsible for all choices and for the content of this paper.
+
+\section{Supplementary tables and figures}\label{app:extra}
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=0.5\textwidth]{fig6_weeks_observed.pdf}
+  \caption{Test AUC against the number of weeks of box office used to build the features, with 95\% bootstrap bands. Fixed sample of runs that played at least nine weeks.}\label{fig:weeks}
+\end{figure}
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=0.42\textwidth]{fig2_roc.pdf}
+  \caption{ROC curves on the test runs.}\label{fig:roc}
+\end{figure}
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=\textwidth]{fig3_drivers.pdf}
+  \caption{Left: standardised coefficients of the logistic regression (positive means more likely to close). Right: permutation importance of the random forest on the test runs.}\label{fig:drivers}
+\end{figure}
+\begin{table}[h]
+  \caption{Rolling-origin evaluation: training on runs opening before each cut, testing on the next five years of openings.}\label{tab:rolling}
+  \centering\small
+  \resizebox{\textwidth}{!}{\input{\tabdir/tab8_rolling.tex}}
+\end{table}
+\begin{table}[h]
+  \caption{The three types of start. Centres are computed on the training runs; closing rates are the share of runs that close within 26 weeks.}\label{tab:clusters}
+  \centering\small
+  \resizebox{\textwidth}{!}{\input{\tabdir/tab3_clusters.tex}}
+\end{table}
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=0.62\textwidth]{fig7_kaplan_meier.pdf}
+  \caption{Kaplan--Meier estimates of the share of runs still playing, by type of start (all 1{,}167 runs, censored runs included). The dashed line marks 26 weeks.}\label{fig:km}
+\end{figure}
+\begin{table}[h]
+  \caption{Classification on the test runs (opening 2010--2019). The base rate is the share of runs that close. Rows 3 to 5 are robustness checks with the logistic regression.}\label{tab:clf}
+  \centering\small
+  \input{\tabdir/tab2_classification.tex}
+\end{table}
+\begin{table}[h]
+  \caption{LSTM against the logistic regression on the same runs; bootstrap interval of the difference in AUC (LSTM minus logit).}\label{tab:lstm}
+  \centering\small
+  \resizebox{\textwidth}{!}{\input{\tabdir/tab11_lstm.tex}}
+\end{table}
+
+\begin{table}[h]
+  \caption{Checks of the $k$-means clusters on the training runs.}\label{tab:checks}
+  \centering\small
+  \input{\tabdir/tab12_cluster_checks.tex}
+\end{table}
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=\textwidth]{fig9_cluster_checks.pdf}
+  \caption{Left: first two principal components of the early trajectories, coloured by $k$-means cluster. Right: top of the Ward dendrogram.}\label{fig:checks}
+\end{figure}
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=0.62\textwidth]{fig1_run_length.pdf}
+  \caption{Run lengths in the classification sample (log scale). The orange line marks 26 weeks.}\label{fig:length}
+\end{figure}
+\begin{table}[h]
+  \caption{Cox proportional hazards model (777 training runs). Hazard ratios for a one-standard-deviation increase in each feature; below 1 means a lower risk of closing in any given week.}\label{tab:cox}
+  \centering\small
+  \input{\tabdir/tab5_cox.tex}
+\end{table}
+\begin{table}[h]
+  \caption{Stylised value of closing runs after week 4 when the calibrated probability of closing exceeds $t$, 370 test runs, assuming a weekly margin of $\pm$15\% of gross (an assumption, not data). Value against keeping every run open, in millions of 2020 dollars.}\label{tab:dollars}
+  \centering\small
+  \input{\tabdir/tab9_dollars.tex}
+\end{table}
+\begin{table}[h]
+  \caption{Cleaning and sample construction.}\label{tab:sample}
+  \centering\small
+  \input{\tabdir/tab1_sample.tex}
+\end{table}
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=0.5\textwidth]{fig5_regression.pdf}
+  \caption{Predicted and observed run length for the test runs (log scales). The dashed line marks a perfect prediction.}\label{fig:reg}
+\end{figure}
+
+
+\end{document}

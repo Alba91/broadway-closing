@@ -1,0 +1,1 @@
+{"logit_C":0.001,"forest":"{'max_depth': 3, 'min_samples_leaf': 5}","cv_auc_logit":0.754,"cv_auc_forest":0.749,"auc_diff_ci_low":-0.02,"auc_diff_ci_high":0.027,"auc_ci_logit":[0.754,0.853],"auc_ci_forest":[0.757,0.857],"n_train":777,"n_test":370}

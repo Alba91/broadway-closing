@@ -1,0 +1,1 @@
+{"n_runs":1167.0,"n_censored":24.0,"n_train":777.0,"n_test":390.0,"n_test_censored":20.0,"logrank_p":1.97868527e-27,"c_index_train":0.687,"c_index_test":0.698,"ph_min_p":0.082}

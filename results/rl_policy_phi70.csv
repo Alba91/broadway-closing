@@ -1,0 +1,286 @@
+week_group,capacity_group,trend,start_type,visits,value_of_continuing,close
+0,0,0,Building,15,-65.1,True
+0,0,0,Weak start,104,-95.6,True
+0,0,1,Weak start,37,-215.9,True
+0,0,2,Building,10,-57.8,True
+0,0,2,Weak start,28,-96.1,True
+0,1,0,Strong start,21,1381.0,False
+0,1,0,Building,25,107.5,False
+0,1,0,Weak start,98,-82.7,True
+0,1,1,Building,7,25.9,False
+0,1,1,Weak start,48,-82.0,True
+0,1,2,Building,20,181.7,False
+0,1,2,Weak start,57,-54.9,True
+0,2,0,Strong start,48,2005.0,False
+0,2,0,Building,47,183.5,False
+0,2,0,Weak start,111,-56.9,True
+0,2,1,Strong start,6,1870.2,False
+0,2,1,Building,9,325.9,False
+0,2,1,Weak start,48,-53.4,True
+0,2,2,Strong start,5,2629.9,False
+0,2,2,Building,33,467.7,False
+0,2,2,Weak start,81,-20.1,True
+0,3,0,Strong start,135,2548.4,False
+0,3,0,Building,43,508.7,False
+0,3,0,Weak start,49,-4.2,True
+0,3,1,Strong start,35,3160.6,False
+0,3,1,Building,13,528.7,False
+0,3,1,Weak start,39,54.0,False
+0,3,2,Strong start,39,3038.5,False
+0,3,2,Building,45,761.6,False
+0,3,2,Weak start,94,89.5,False
+0,4,0,Strong start,242,3235.3,False
+0,4,0,Building,45,721.2,False
+0,4,0,Weak start,12,89.2,False
+0,4,1,Strong start,84,3464.0,False
+0,4,1,Building,16,735.6,False
+0,4,1,Weak start,13,73.1,False
+0,4,2,Strong start,133,3471.9,False
+0,4,2,Building,84,921.5,False
+0,4,2,Weak start,52,196.7,False
+0,5,0,Strong start,226,3802.8,False
+0,5,0,Building,34,1108.1,False
+0,5,1,Strong start,145,4002.6,False
+0,5,1,Building,26,1230.5,False
+0,5,1,Weak start,5,464.9,False
+0,5,2,Strong start,284,4102.5,False
+0,5,2,Building,76,1226.7,False
+0,5,2,Weak start,23,275.9,False
+0,6,0,Strong start,115,4459.2,False
+0,6,0,Building,7,1176.4,False
+0,6,1,Strong start,325,4833.0,False
+0,6,1,Building,24,1556.4,False
+0,6,2,Strong start,305,4630.7,False
+0,6,2,Building,39,1595.5,False
+0,6,2,Weak start,6,689.7,False
+1,0,0,Strong start,9,870.0,False
+1,0,0,Building,11,-77.3,True
+1,0,0,Weak start,46,-114.5,True
+1,0,1,Weak start,28,-123.5,True
+1,0,2,Weak start,24,-105.4,True
+1,1,0,Strong start,34,1555.4,False
+1,1,0,Building,14,181.5,False
+1,1,0,Weak start,47,-112.7,True
+1,1,1,Strong start,10,1118.2,False
+1,1,1,Building,11,42.3,False
+1,1,1,Weak start,26,-72.8,True
+1,1,2,Strong start,12,1460.9,False
+1,1,2,Building,12,179.2,False
+1,1,2,Weak start,37,-72.5,True
+1,2,0,Strong start,80,2282.3,False
+1,2,0,Building,34,419.4,False
+1,2,0,Weak start,53,-65.6,True
+1,2,1,Strong start,30,2414.2,False
+1,2,1,Building,13,380.9,False
+1,2,1,Weak start,25,-32.0,True
+1,2,2,Strong start,22,2202.1,False
+1,2,2,Building,23,506.4,False
+1,2,2,Weak start,52,-36.7,True
+1,3,0,Strong start,127,2649.1,False
+1,3,0,Building,50,674.1,False
+1,3,0,Weak start,37,39.2,False
+1,3,1,Strong start,49,2885.4,False
+1,3,1,Building,12,834.8,False
+1,3,1,Weak start,22,68.0,False
+1,3,2,Strong start,76,2667.2,False
+1,3,2,Building,35,706.4,False
+1,3,2,Weak start,45,61.5,False
+1,4,0,Strong start,146,3224.1,False
+1,4,0,Building,47,954.5,False
+1,4,0,Weak start,22,193.4,False
+1,4,1,Strong start,75,3368.5,False
+1,4,1,Building,19,1073.5,False
+1,4,1,Weak start,21,223.3,False
+1,4,2,Strong start,109,3279.3,False
+1,4,2,Building,44,1011.1,False
+1,4,2,Weak start,29,205.3,False
+1,5,0,Strong start,135,3727.5,False
+1,5,0,Building,23,1350.8,False
+1,5,0,Weak start,5,360.5,False
+1,5,1,Strong start,100,3768.5,False
+1,5,1,Building,17,1577.5,False
+1,5,1,Weak start,7,647.9,False
+1,5,2,Strong start,129,3856.2,False
+1,5,2,Building,35,1210.0,False
+1,5,2,Weak start,15,379.4,False
+1,6,0,Strong start,97,4671.6,False
+1,6,0,Building,5,1224.6,False
+1,6,1,Strong start,419,5262.5,False
+1,6,1,Building,37,1935.9,False
+1,6,2,Strong start,179,4786.5,False
+1,6,2,Building,25,1922.7,False
+1,6,2,Weak start,7,1420.8,False
+2,0,0,Strong start,12,472.5,False
+2,0,0,Building,16,44.9,False
+2,0,0,Weak start,25,-106.2,True
+2,0,1,Building,9,3.3,False
+2,0,1,Weak start,18,-64.1,True
+2,0,2,Strong start,5,448.3,False
+2,0,2,Building,5,-51.4,True
+2,0,2,Weak start,11,-152.6,True
+2,1,0,Strong start,51,2258.7,False
+2,1,0,Building,21,278.3,False
+2,1,0,Weak start,48,-78.7,True
+2,1,1,Strong start,18,2109.4,False
+2,1,1,Building,7,160.0,False
+2,1,1,Weak start,12,-101.7,True
+2,1,2,Strong start,18,1157.1,False
+2,1,2,Building,13,349.0,False
+2,1,2,Weak start,29,-47.5,True
+2,2,0,Strong start,130,2943.8,False
+2,2,0,Building,62,690.5,False
+2,2,0,Weak start,56,-20.8,True
+2,2,1,Strong start,70,2668.0,False
+2,2,1,Building,22,725.8,False
+2,2,1,Weak start,27,89.3,False
+2,2,2,Strong start,67,2836.3,False
+2,2,2,Building,24,744.0,False
+2,2,2,Weak start,46,17.9,False
+2,3,0,Strong start,190,3556.8,False
+2,3,0,Building,59,854.9,False
+2,3,0,Weak start,50,181.4,False
+2,3,1,Strong start,103,3620.5,False
+2,3,1,Building,30,997.7,False
+2,3,1,Weak start,37,123.9,False
+2,3,2,Strong start,160,3499.8,False
+2,3,2,Building,78,974.2,False
+2,3,2,Weak start,50,220.3,False
+2,4,0,Strong start,216,4487.4,False
+2,4,0,Building,51,1351.5,False
+2,4,0,Weak start,25,436.3,False
+2,4,1,Strong start,119,4354.8,False
+2,4,1,Building,22,1606.9,False
+2,4,1,Weak start,15,546.4,False
+2,4,2,Strong start,207,4422.6,False
+2,4,2,Building,50,1522.5,False
+2,4,2,Weak start,42,447.5,False
+2,5,0,Strong start,204,4943.0,False
+2,5,0,Building,31,1935.0,False
+2,5,0,Weak start,18,741.2,False
+2,5,1,Strong start,107,5077.9,False
+2,5,1,Building,23,2005.7,False
+2,5,1,Weak start,17,699.9,False
+2,5,2,Strong start,213,5198.1,False
+2,5,2,Building,57,2050.3,False
+2,5,2,Weak start,27,797.7,False
+2,6,0,Strong start,122,6241.3,False
+2,6,0,Building,16,3113.1,False
+2,6,1,Strong start,625,6997.9,False
+2,6,1,Building,77,3717.0,False
+2,6,1,Weak start,25,2424.7,False
+2,6,2,Strong start,201,6012.7,False
+2,6,2,Building,37,2786.1,False
+2,6,2,Weak start,12,1262.8,False
+3,0,0,Strong start,7,6670.7,False
+3,0,0,Building,11,178.7,False
+3,0,0,Weak start,6,-65.2,True
+3,0,1,Building,8,184.8,False
+3,0,2,Building,5,77.3,False
+3,1,0,Strong start,53,5714.3,False
+3,1,0,Building,24,872.2,False
+3,1,0,Weak start,23,-44.9,True
+3,1,1,Strong start,23,5382.0,False
+3,1,1,Building,7,775.2,False
+3,1,1,Weak start,6,16.7,False
+3,1,2,Strong start,15,5789.2,False
+3,1,2,Building,12,683.8,False
+3,1,2,Weak start,9,94.9,False
+3,2,0,Strong start,175,5994.7,False
+3,2,0,Building,39,1368.1,False
+3,2,0,Weak start,30,206.9,False
+3,2,1,Strong start,63,6113.6,False
+3,2,1,Building,17,1457.2,False
+3,2,1,Weak start,14,199.0,False
+3,2,2,Strong start,89,5932.3,False
+3,2,2,Building,38,1433.0,False
+3,2,2,Weak start,24,133.3,False
+3,3,0,Strong start,243,6802.7,False
+3,3,0,Building,52,1619.7,False
+3,3,0,Weak start,49,415.8,False
+3,3,1,Strong start,84,6997.4,False
+3,3,1,Building,22,1576.4,False
+3,3,1,Weak start,16,392.6,False
+3,3,2,Strong start,191,6923.7,False
+3,3,2,Building,38,1604.4,False
+3,3,2,Weak start,36,431.8,False
+3,4,0,Strong start,248,7527.2,False
+3,4,0,Building,49,2063.2,False
+3,4,0,Weak start,41,545.2,False
+3,4,1,Strong start,112,7597.0,False
+3,4,1,Building,27,2150.5,False
+3,4,1,Weak start,18,580.7,False
+3,4,2,Strong start,221,7684.8,False
+3,4,2,Building,61,2171.2,False
+3,4,2,Weak start,48,635.1,False
+3,5,0,Strong start,240,8481.9,False
+3,5,0,Building,28,2742.8,False
+3,5,0,Weak start,16,610.2,False
+3,5,1,Strong start,146,8787.1,False
+3,5,1,Building,16,2985.5,False
+3,5,1,Weak start,18,789.4,False
+3,5,2,Strong start,268,7961.7,False
+3,5,2,Building,40,2998.1,False
+3,5,2,Weak start,34,828.7,False
+3,6,0,Strong start,182,9542.8,False
+3,6,0,Building,24,4507.2,False
+3,6,0,Weak start,8,1369.2,False
+3,6,1,Strong start,776,10197.6,False
+3,6,1,Building,132,4974.8,False
+3,6,1,Weak start,65,2488.5,False
+3,6,2,Strong start,299,9644.3,False
+3,6,2,Building,31,4136.1,False
+3,6,2,Weak start,13,2052.9,False
+4,0,0,Strong start,13,9689.5,False
+4,0,0,Weak start,7,-14.0,True
+4,1,0,Strong start,56,8751.8,False
+4,1,0,Building,19,2945.2,False
+4,1,0,Weak start,12,25.4,False
+4,1,1,Strong start,14,8893.0,False
+4,1,2,Strong start,19,9749.7,False
+4,1,2,Building,5,2903.0,False
+4,1,2,Weak start,6,76.8,False
+4,2,0,Strong start,260,9807.3,False
+4,2,0,Building,60,3366.7,False
+4,2,0,Weak start,36,270.8,False
+4,2,1,Strong start,62,9699.2,False
+4,2,1,Building,25,3416.9,False
+4,2,1,Weak start,11,210.5,False
+4,2,2,Strong start,115,9852.7,False
+4,2,2,Building,29,3420.9,False
+4,2,2,Weak start,23,314.6,False
+4,3,0,Strong start,636,10568.7,False
+4,3,0,Building,92,4049.0,False
+4,3,0,Weak start,40,647.1,False
+4,3,1,Strong start,212,10653.9,False
+4,3,1,Building,38,4008.3,False
+4,3,1,Weak start,12,569.5,False
+4,3,2,Strong start,366,10416.3,False
+4,3,2,Building,64,3998.7,False
+4,3,2,Weak start,34,551.8,False
+4,4,0,Strong start,1116,11014.5,False
+4,4,0,Building,103,4555.2,False
+4,4,0,Weak start,51,978.6,False
+4,4,1,Strong start,505,11322.2,False
+4,4,1,Building,54,4599.4,False
+4,4,1,Weak start,22,1001.7,False
+4,4,2,Strong start,849,11183.1,False
+4,4,2,Building,104,4779.7,False
+4,4,2,Weak start,44,1026.7,False
+4,5,0,Strong start,1258,11792.9,False
+4,5,0,Building,119,5525.8,False
+4,5,0,Weak start,45,1133.3,False
+4,5,1,Strong start,787,12012.2,False
+4,5,1,Building,77,5559.1,False
+4,5,1,Weak start,26,1164.6,False
+4,5,2,Strong start,1324,11885.8,False
+4,5,2,Building,129,5611.2,False
+4,5,2,Weak start,59,1188.6,False
+4,6,0,Strong start,801,12512.7,False
+4,6,0,Building,74,6386.7,False
+4,6,0,Weak start,11,1187.8,False
+4,6,1,Strong start,3187,12856.1,False
+4,6,1,Building,334,6694.0,False
+4,6,1,Weak start,24,1398.2,False
+4,6,2,Strong start,1503,12535.1,False
+4,6,2,Building,141,6340.6,False
+4,6,2,Weak start,36,1285.8,False

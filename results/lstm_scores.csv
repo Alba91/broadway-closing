@@ -1,0 +1,3 @@
+window,n_test,auc_logit,auc_lstm,lstm_seed_min,lstm_seed_max,diff_ci_low,diff_ci_high
+4 weeks (classification sample),370,0.806,0.818,0.804,0.827,-0.006,0.031
+8 weeks (runs of 9+ weeks),338,0.843,0.855,0.825,0.857,-0.016,0.039

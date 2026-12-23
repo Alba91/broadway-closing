@@ -17,6 +17,8 @@
 \emergencystretch=2em
 \makeatletter
 \@ifundefined{MSCcodes}{\@ifundefined{AMS}{}{\newenvironment{MSCcodes}{\begin{AMS}}{\end{AMS}}}}{}
+\DeclareRobustCommand{\qmarkx}{?\gdef\@mypunct{\gdef\@mypunct{.}}}
+\newcommand{\qmark}{\texorpdfstring{\qmarkx}{?}}
 \makeatother
 \graphicspath{{../figures/}}
 \newcommand{\tabdir}{../tables}
@@ -126,7 +128,7 @@ Three choices protect the evaluation: standardisation is learned inside each pip
 \section{Results}\label{sec:results}
 The results follow the four questions. The test runs are the 370 runs that opened between 2010 and 2019, of which 73.2\% close within 26 weeks; because the same test runs are used to compare many models, a difference in AUC of 0.02 or less, which lies inside every bootstrap interval of a difference reported below, is not treated as a finding.
 
-\subsection{Can closing be predicted?}\label{sec:res-predict}
+\subsection{Can closing be predicted\qmark}\label{sec:res-predict}
 Yes. Table~\ref{tab:models} (and Figure~\ref{fig:roc} in Appendix~\ref{app:extra}) reports the performance on the test runs. The logistic regression reaches an AUC of 0.806 (95\% bootstrap interval 0.754 to 0.853). The random forest reaches 0.808 (0.757 to 0.857), the difference with the logistic regression lying between $-0.020$ and $+0.027$ with 95\% confidence; the neural network reaches 0.808 and $k$-nearest neighbours 0.800. Four models of very different flexibility hit the same ceiling, which is a result in itself: the information is in the data, not in the model, and the relation between the features and closing is close to linear in the log variables. The balanced accuracy and Brier score differ mainly because the logit's strong penalty pulls its probabilities towards one half (Section~\ref{sec:res-decision}).
 
 \begin{table}[!htbp]
@@ -135,7 +137,7 @@ Yes. Table~\ref{tab:models} (and Figure~\ref{fig:roc} in Appendix~\ref{app:extra
   \input{\tabdir/tab10_models.tex}
 \end{table}
 
-\paragraph{Is the signal real?} Three checks guard against a lucky result (Tables~\ref{tab:clf} and~\ref{tab:rolling} in Appendix~\ref{app:extra}). Without the opening year the AUC is 0.808: the signal is not a calendar trend. With four different cuts, the AUC of the logistic regression ranges from 0.753 (tested on 2008--2012) to 0.811 (2012--2016), and in every period the forest and the model without the opening year are within 0.005 of it: the signal is stable over time, but 0.81 on the main split is at the top of that range, so 0.75 to 0.81 is the honest expectation. With a 52-week horizon the AUC rises to 0.842.
+\paragraph{Is the signal real\qmark} Three checks guard against a lucky result (Tables~\ref{tab:clf} and~\ref{tab:rolling} in Appendix~\ref{app:extra}). Without the opening year the AUC is 0.808: the signal is not a calendar trend. With four different cuts, the AUC of the logistic regression ranges from 0.753 (tested on 2008--2012) to 0.811 (2012--2016), and in every period the forest and the model without the opening year are within 0.005 of it: the signal is stable over time, but 0.81 on the main split is at the top of that range, so 0.75 to 0.81 is the honest expectation. With a 52-week horizon the AUC rises to 0.842.
 
 \paragraph{What the models use} Figure~\ref{fig:drivers} in Appendix~\ref{app:extra} shows that the logistic regression and the forest agree: a higher real weekly gross, a larger theatre, a higher capacity, higher prices and a rising capacity over the first month all lower the probability of closing. The opening year raises it slightly: later runs are more likely to close early at equal box office, which may reflect the growth of runs planned as short engagements. The seasonal opening, the number of performances and the growth of the gross play almost no role. Because the logistic coefficients are strongly shrunk, their sizes should be read as a ranking, not as marginal effects. The depth-3 tree is weaker (AUC 0.706) but turns this into a rule a producer can read. Its best branch is a run grossing more than about \$374{,}000 a week in its first month (2020 dollars), in a theatre of more than about 1{,}030 seats, with at least two weeks of previews: 39\% of such training runs close within six months (50\% in the test period), against 69\% to 100\% in every other branch.
 
@@ -143,7 +145,7 @@ Yes. Table~\ref{tab:models} (and Figure~\ref{fig:roc} in Appendix~\ref{app:extra
 
 Every variable the models rely on measures a level: how much, how full, how expensive. This raises the second question: is the level all there is, or does the way a start unfolds add something the averages miss?
 
-\subsection{What carries the signal: level or shape?}\label{sec:res-shape}
+\subsection{What carries the signal: level or shape\qmark}\label{sec:res-shape}
 Four approaches look for information beyond the level, and all four come back with the same answer.
 
 \paragraph{Types of start} The silhouette score prefers $k=2$ (0.379) and the mixture's BIC $k=4$; I keep $k=3$, which separates an interpretable third group at a small cost (silhouette 0.355). Figure~\ref{fig:clusters} (and Table~\ref{tab:clusters} in Appendix~\ref{app:extra}) describes a \emph{strong start} (capacity about 85\%, flat; 62\% close), a \emph{building} start (capacity from 56\% to 72\%, gross up 64\% from week 2 to 4; 69\% close) and a \emph{weak start} (about 53\% falling to 49\%; 88\% close). The types differ in their closing rates, but they do not improve the prediction: adding the cluster indicators to the logistic regression moves the test AUC from 0.806 to 0.804, and the clusters alone reach only 0.571. The information in the type of start is the information in its level, which the averages already contain.
@@ -164,7 +166,7 @@ The types are not even natural groups (Figure~\ref{fig:checks} and Table~\ref{ta
 
 The answer to the second question is therefore the level. How many seats are sold, at what price and in what theatre says nearly everything; whether the start is building or fading, the order of the weeks and the summaries add nothing that survives the noise. Knowing \emph{whether} a run will close, the next question is \emph{when}.
 
-\subsection{How long will a run last?}\label{sec:res-length}
+\subsection{How long will a run last\qmark}\label{sec:res-length}
 Table~\ref{tab:reg} reports the prediction of the run length for the 204 test runs that opened between 2010 and March 2015. The ridge regression explains 24\% of the out-of-sample variance of the log length, against zero for the training mean, and its typical error is a factor of 1.76, against 1.87 for the training mean. The random forest is again no better ($R^2 = 0.18$), but the Gaussian process is: it explains 34\% of the variance, with a typical error of a factor of 1.67. The coefficients have the same signs as in the classification: higher prices, higher gross, higher and rising capacity and more preview weeks go with longer runs, and later opening years with shorter ones.
 
 \begin{table}[!htbp]
@@ -185,7 +187,7 @@ The main contribution of the Gaussian process is honesty about uncertainty (Figu
 
 The model can say which runs are at risk, but not precisely when they will close. A producer must therefore decide under real uncertainty, which is the last question.
 
-\subsection{What should a producer do?}\label{sec:res-decision}
+\subsection{What should a producer do\qmark}\label{sec:res-decision}
 \paragraph{Probabilities before decisions} The left panel of Figure~\ref{fig:decision} shows why the decision step needs care. The baseline logistic regression ranks well but its probabilities are wrong: it predicts on average a 48\% chance of closing when 73\% of the test runs close, because the class weights and the strong penalty pull every probability towards one half. Refitted without weights, the logistic regression keeps the same ranking (AUC 0.807) and becomes well calibrated: its mean prediction is 71\%, and its Brier score falls from 0.238 to 0.152.
 
 \paragraph{A decision after four weeks} The right panel of Figure~\ref{fig:decision} shows the decision curve of the calibrated model. Acting on every run only makes sense at low thresholds; its net benefit turns negative above $t = 0.73$. The model beats both simple rules at every threshold from 0.30 to 0.95. At $t = 0.8$ (giving up a would-be survivor four times as costly as financing a failure), acting on every run has a net benefit of $-0.34$ per run, the model $+0.20$.

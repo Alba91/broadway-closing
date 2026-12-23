@@ -27,7 +27,7 @@ Using weekly box-office data for every Broadway production from 1985 to 2020, th
 ## Repository layout
 
 ```
-data/raw/            raw files (grosses.csv, cpi.csv), written by notebook 01
+data/raw/            raw files (grosses.csv, cpi.csv, synopses.csv), written by notebook 01
 data/processed/      cleaned weekly panel and one row per run, written by notebook 02
 src/broadway.py      cleaning rules, run construction, features, samples, train/test split
 notebooks/           one notebook per stage, run in this order:
@@ -74,14 +74,14 @@ python -m ipykernel install --prefix="$VIRTUAL_ENV" --name python3
 
 The Nuvolos base environment has older versions of scikit-learn, SciPy and NumPy and no lifelines, so the separate environment keeps the exact versions used for the paper; the extra index installs the CPU-only build of PyTorch. Or open the notebooks in JupyterLab and run them in order with *Kernel > Restart Kernel and Run All Cells*.
 
-- **Running time:** about 5 minutes in the course's Nuvolos workspace (measured: 4 min 47 s, Python 3.12) and about 10 minutes on a 2-core laptop without a GPU, plus a few minutes for the first installation (most of it in notebooks 03, 05 and 06, which tune the models, fit the Gaussian process and bootstrap).
+- **Running time:** about 5 minutes in the course's Nuvolos workspace (measured: 4 min 47 s, Python 3.12) and about 10 minutes on a 2-core laptop without a GPU, mostly in notebooks 03, 05 and 06, which tune the models, fit the Gaussian process and bootstrap. The first installation takes a few more minutes.
 - **Output:** the processed data in `data/processed/`, model results in `results/`, and every figure and table of the paper in `figures/` and `tables/`.
 - **Resources:** nothing beyond the provided workspace. No GPU.
 - **Internet:** notebook 01 downloads the raw files; if the download fails, it uses the copies in `data/raw/`.
 - **Randomness:** every random step uses the seed 42 set in `src/broadway.py`. With the versions in `requirements.txt`, a fresh run reproduces the results files exactly; other scikit-learn versions can change the random forest's numbers slightly.
 - **Keys:** none needed.
 
-To compile the paper on Overleaf, open the SIAM template ("Template for SIAM journals"), replace its main file with `paper/main.tex`, and upload the folders `figures/` and `tables/` next to it; then change `\graphicspath{{../figures/}}` to `\graphicspath{{figures/}}` and `\newcommand{\tabdir}{../tables}` to `\newcommand{\tabdir}{tables}`.
+`paper/main.pdf` was compiled on Overleaf with the SIAM template ("Template for SIAM journals", class `siamart171218`). To recompile it, open that template, upload `paper/main.tex` and the folders `figures/` and `tables/`, set `main.tex` as the main document (Menu > Main document), and change `\graphicspath{{../figures/}}` to `\graphicspath{{figures/}}` and `\newcommand{\tabdir}{../tables}` to `\newcommand{\tabdir}{tables}`.
 
 ## Data and licence
 

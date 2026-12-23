@@ -5,7 +5,7 @@ Semester project, Advanced Data Analytics, HEC Lausanne, Autumn 2026. Author: Al
 Using weekly box-office data for every Broadway production from 1985 to 2020, the project asks four questions: can the first four weeks of a run predict that it closes within six months; what carries that signal, the level of box office or the shape of the start; how long a run will last; and what a producer should do with the prediction.
 
 - **Paper:** `paper/main.pdf` (source `paper/main.tex`, SIAM article style)
-- **Presentation:** recorded video (12 min 30 s), https://youtu.be/2Z-sH1-RX6U (script in `presentation/video_script.md`)
+- **Presentation:** recorded video (12 min 30 s), https://youtu.be/2Z-sH1-RX6U
 
 ## Main results
 
